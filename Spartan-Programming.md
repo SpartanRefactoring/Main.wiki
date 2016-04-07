@@ -1,8 +1,8 @@
 Spartan programming gathers many techniques discussed in the literature, adding some of its own, into a unique coding style whose main objective is minimal use of various elements of the programming language which may contribute to complexity. This programming style relies on strict self-discipline, avoiding some of the opportunities offered by the underlying language, geared at achieving the programming equivalent of laconic speech.
 
-Spartan programming is not directly concerned with readability, at least not in its subjective and cultural-dependent sense. In fact, spartan programs will bring much misery to anyone preferring long, verbose programs.
+Spartan programming is not directly concerned with [readability](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Readability), at least not in its subjective and cultural-dependent sense. In fact, spartan programs will bring much misery to anyone preferring long, verbose programs.
 
-In certain ways, spartan programming is a coding style, just like the Linux kernel style guide. But, spartan programming is more than just a technical coding style, in that is has a single underlying, unifying principle---minimalism and simplicity taken to extremes.
+In certain ways, spartan programming is a coding style, just like [the Linux kernel style guide](http://kernel.org/doc/Documentation/CodingStyle). But, spartan programming is more than just a technical coding style, in that is has a single underlying, unifying principle---minimalism and simplicity taken to extremes.
 
 1. [History] (#history)
 2. [Metrics] (#metrics)
