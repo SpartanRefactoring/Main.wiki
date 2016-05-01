@@ -64,9 +64,9 @@ The main techniques offered by the discipline are:
 2. Minimizing the interaction possible through these parameters, by preferring input parameters to output parameters, output parameters to input-output parameters, input-output parameters to parameters passed by reference, and parameters passed by reference to parameters passed by name
 
 ### Minimal use of control ###
-1. Minimizing the use of conditionals by using specialized constructs such [ternarization](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Ternarization), inheritance, and classes such as Class Defaults, Class Once and Class Separator
+1. Minimizing the use of conditionals by using specialized constructs such [ternarization](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Ternarization), inheritance, and classes such as [Class Defaults](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Enum-Defaults), [Class Once](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Enum-Once) and [Class Separator](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-Separator)
 2. Simplifying conditionals with early `return`.
-3. Minimizing the use of looping constructs, by using action applicator classes such as Class Separate and Class FileSystemVisitor.
+3. Minimizing the use of looping constructs, by using action applicator classes such as [Class Separate](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Enum-Separate) and [Class FileSystemVisitor](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-FileSystemVisitor).
 4. Simplifying logic of iteration with early exits (via `return`, `continue` and `break` statements).
 
 ### Careful use of screen space ###
@@ -87,35 +87,34 @@ The main techniques offered by the discipline are:
 The following represents a not-so-small sample of spartan programming code in Java.
 
 ### Instantiable classes ###
-* Class Position
-* Class Tag
-* Class Stopper
-* Class CSVLine
-* Class CSVWriter
-* Class MultiMap
-* Class Statistics
-* Class Graph
-* Class Tab
+* [Class Position](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-Position)
+* [Class Tag](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-Tag)
+* [Class Stopper](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-Stopper)
+* [Class CSVLine](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-CSVLine)
+* [Class CSVWriter](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-CSVWriter)
+* [Class MultiMap](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-MultiMap)
+* [Class Statistics](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-Statistics)
+* [Class Graph](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-Graph)
+* [Class Tab](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-Tab)
 
 ### Utility classes ###
-* Class Anagrams
-* Class Box
-* Class Unbox
-* Class DBC
-* Class Permutation
+* [Class Box](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-Box)
+* [Class Unbox](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-Unbox)
+* [Class DBC](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-DBC)
+* [Class Permutation](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-Permutation)
 
 ### Classical data structures ###
-* Class AVLTree
-* Class Graph
+* [Class AVLTree](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-AVLTree)
+* [Class Graph](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-Graph)
 
 ### Graph algorithms ###
-* Class LongestWalkProcessor
-* Class StrongComponentProcessor
+* [Class LongestWalkProcessor](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-LongestWalkProcessor)
+* [Class StrongComponentProcessor](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-StrongComponentProcessor)
 
 ### Small applications ###
-* Class MedianExperimentor
-* Class ExploreClass
-* Class FindClassFile
+* [Class MedianExperimentor](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-MedianExperimentor)
+* [Class ExploreClass](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-ExploreClass)
+* [Class FindClassFile](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-FindClassFile)
 
 ## Library classes ##
 Spartan programming suggests encapsulating control with appropriate abstraction mechanisms. The following Java classes:
@@ -125,17 +124,17 @@ Spartan programming suggests encapsulating control with appropriate abstraction 
 * are useful to anyone practicing spartan programming
 
 ### Classes reifying conditionals ###
-* Class All
-* Class Once
-* Class Separator
-* Class STOP
-* Class Defaults
-* Class On
+* [Class All](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Enum-All)
+* [Class Once](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Enum-Once)
+* [Class Separator](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-Separator)
+* [Class STOP](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Enum-Stop)
+* [Class Defaults](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Enum-Defaults)
+* [Class On](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Enum-On)
 
 ### Iteration and visitation classes ###
-* Class DFS
-* Class FileSystemVisitor
-* Class Separate
+* [Class DFS](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-DepthFirstSearch)
+* [Class FileSystemVisitor](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-FileSystemVisitor)
+* [Class Separate](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Enum-Separate)
 
 ### Reifying algorithms ###
-* Class ApproximateMedian
+* [Class ApproximateMedian](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Class-ApproximateMedian)
