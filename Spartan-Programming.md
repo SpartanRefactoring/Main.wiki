@@ -31,19 +31,19 @@ The coding guidelines began with a dozen or so printed pages, "a little book of 
 ## Metrics ##
 Spartan programming strives for simultaneous minimization of all of the following measures of code complexity:
 
-* Horizontal complexity, that is, the depth of nesting of control structures, just as the total line length.
-* Vertical complexity, that is, module length in lines.
-* Token count
-* Character count
-* Parameters, that is the number of parameters to a routine or a generic structure.
-* Variables
+* [Horizontal complexity](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Horizontal-complexity), that is, the depth of nesting of control structures, just as the total line length.
+* [Vertical complexity](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Vertical-complexity), that is, module length in lines.
+* [Token count](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Number-of-Tokens)
+* [Character count](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Character-count)
+* [Parameters](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Parameters), that is the number of parameters to a routine or a generic structure.
+* [Variables](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Variable-elimination)
 * loops, that is the number of iterative instructions and their nesting level.
 * conditionals, that is the number of `if` and multiple branch `switch` statements.
 
 The latter two are related to, but not the same as cycolomatic complexity
 
 ## Rationale ##
-On the one hand, the Babylonian tower principle states that there is a limit to the number of abstraction levels that a software system may have. On the other hand, the seven plus minus one or two principle sets a limit on the number of subcomponents that may constitute a super component. The spartan programming approach makes it possible to erect slightly higher software towers, by stretching the capabilities of basic modules further. Simple, spartan like modules, make a stronger foundation.
+On the one hand, the [Babylonian Tower principle](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/The-Babylonian-Tower-principle) states that there is a limit to the number of abstraction levels that a software system may have. On the other hand, the [seven plus minus one or two principle](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/%22Seven-plus-minus-one-or-two%22-principle) sets a limit on the number of subcomponents that may constitute a super component. The spartan programming approach makes it possible to erect slightly higher software towers, by stretching the capabilities of basic modules further. Simple, spartan like modules, make a stronger foundation.
 
 ## Techniques ##
 The main techniques offered by the discipline are:
@@ -64,7 +64,7 @@ The main techniques offered by the discipline are:
 2. Minimizing the interaction possible through these parameters, by preferring input parameters to output parameters, output parameters to input-output parameters, input-output parameters to parameters passed by reference, and parameters passed by reference to parameters passed by name
 
 ### Minimal use of control ###
-1. Minimizing the use of conditionals by using specialized constructs such ternarization, inheritance, and classes such as Class Defaults, Class Once and Class Separator
+1. Minimizing the use of conditionals by using specialized constructs such [ternarization](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Ternarization), inheritance, and classes such as Class Defaults, Class Once and Class Separator
 2. Simplifying conditionals with early `return`.
 3. Minimizing the use of looping constructs, by using action applicator classes such as Class Separate and Class FileSystemVisitor.
 4. Simplifying logic of iteration with early exits (via `return`, `continue` and `break` statements).
