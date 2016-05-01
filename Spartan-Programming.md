@@ -75,8 +75,8 @@ The main techniques offered by the discipline are:
 3. Keeping routines short by appropriate modular decomposition
 
 ## Worked out examples ##
-1. Applying spartan programming techniques to a C File
-2. Applying spartan programming techniques to a Java function
+1. Applying spartan programming techniques to a [C File](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Spartan-programming---C-example)
+2. Applying spartan programming techniques to a [Java function](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Spartan-programming---Java-example)
 3. Applying spartan programming techniques to a yet another Java function
 
 ## Related guidelines ##
