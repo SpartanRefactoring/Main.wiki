@@ -49,34 +49,37 @@ git clone git@github.com:SpartanRefactoring/spartan-refactoring.git`
 ```
 
 ##  Import from Eclipse as Maven Project 
- In Eclipse, go to “File->Import->Existing Maven Project” and choose the “SpartanRefactoring” directory
-(not the parent directory“spartan-refactoring”! Ensure that specifies “il.org.spartan.refactoring” in the
-installation window, without “.parent”).
+ 1. In Eclipse, go to “File->Import->Existing Maven Project” and choose the `SpartanRefactoring` directory
+(not the parent directory“spartan-refactoring”! Ensure that specifies `il.org.spartan.refactoring`” in the
+installation window, without `.parent`).
 
-Let Eclipse download and import all the required dependencies (including Eclipse Tycho). This may
-take a few minutes if done for the first time (Maven caches packages in the ~/.m2/repository).
+2. Let Eclipse download and import all the required dependencies (including Eclipse Tycho). This may
+take a few minutes if done for the first time (Maven caches packages in the `~/.m2/repository`).
 Restart Eclipse if necessary.
 
 ## Did you forget anything?
  If done properly until now, there should be an open project in Eclipse called
-“il.org.spartan.refactoring”. If the project has no errors, none should appear, especially not import
+`il.org.spartan.refactoring`. 
+
+No erros  should appear, especially not import
 errors. If there are import errors, make sure that the "essential plugins" stage was carried out correctly and that all the
 dependencies were successfully installed.
 
 ## Run configuration
 Create the run configuration:
-* Go to “Run→Run configurations...”
-* Select “Eclipse Application” and click on the little “New” icon button above it to create a new
+1. Go to “Run→Run configurations...”
+
+2. Select “Eclipse Application” and click on the little “New” icon button above it to create a new
 configuration, which will be called “New_configuration” or something similar. Click on the newly
 created configuration.
-In the “Main” tab:
-
-*  Under the “Program to Run” box, make sure that “Run a product: org.eclipse.platform.ide” is selected
+* In the “Main” tab:  Under the “Program to Run” box, make sure that “Run a product: org.eclipse.platform.ide” is selected
 * In the “Plug-ins” tab: Select “Launch with: plug-ins selected below only” Click “Deselect All”, then click on “Add Required Plug-ins” to the right of the main list.
 *  Manually select the plug-ins “il.org.spartan.refactoring” and “org.eclipse.ui.ide.application”
  (Optional) In the “Common” tab: Select both the “Debug” and “Run” checkboxes under “Display in favorites menu
-* Rename the configuration (for your own convenience), then hit “Apply” and “Close”
-*. Run the plug-in using the newly created run configuration!
+* Rename the configuration (for your own convenience),
+* then hit “Apply” and “Close”
+ Run the plug-in using the newly created run configuration!
+
  If this is still not working, go back to the run configuration, go to the “Plug-ins” tab and select “Launch
 with: All workspace and enabled target plug-ins”. This is less recommended, but has a higher chance of
 working.
