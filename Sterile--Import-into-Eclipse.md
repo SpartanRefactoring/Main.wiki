@@ -10,6 +10,26 @@ clean importing this project into eclipse. For plain maven import, see the instr
 * Remove/rename the “workspace” directory
 * Download and install “Eclipse IDE for Java developers” from eclipse.org
 
+The following script found in the root under name "sterile-eclipse.sh", is a full proof way of running a sterilized version of eclipse
+```
+#!/bin/bash
+set -o xtrace
+touch ~/.m2 && 
+mv ~/.m2 "/tmp/`date`.p2" && 
+touch ~/.p2 && 
+mv ~/.p2 "/tmp/`date`.m2" && 
+touch ~/.eclipse &&  
+mv ~/.eclipse "/tmp/`date`.eclipse" &&
+touch ~/workspace &&  
+mv ~/workspace "/tmp/`date`.workspace" &&
+cd ~/Downloads &&
+touch eclipse &&
+mv eclipse  "/tmp/`date`.eclipse" 
+shopt -s extglob # likely already set in interactive shells
+tar xfz eclipse-$1-*.tar.gz
+eclipse/eclipse -clean -consoleLog -data ~/workspace
+```
+
 ## Essential Plugins
 **Do not begin the next steps until this step is**
 **complete.**
