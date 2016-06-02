@@ -17,15 +17,10 @@ set -o xtrace
 touch ~/.m2 && 
 mv ~/.m2 "/tmp/`date`.p2" && 
 touch ~/.p2 && 
-mv ~/.p2 "/tmp/`date`.m2" && 
-touch ~/.eclipse &&  
-mv ~/.eclipse "/tmp/`date`.eclipse" &&
-touch ~/workspace &&  
-mv ~/workspace "/tmp/`date`.workspace" &&
-cd ~/Downloads &&
-touch eclipse &&
-mv eclipse  "/tmp/`date`.eclipse" 
-shopt -s extglob # likely already set in interactive shells
+mv ~/.p2 "/tmp/`date`.m2" && touch ~/.eclipse &&  mv ~/.eclipse "/tmp/`date`.eclipse" &&
+touch ~/workspace &&  mv ~/workspace "/tmp/`date`.workspace" &&
+cd ~/Downloads && touch eclipse && mv eclipse  "/tmp/`date`.eclipse" 
+shopt -s extglob 
 tar xfz eclipse-$1-*.tar.gz
 eclipse/eclipse -clean -consoleLog -data ~/workspace
 ```
@@ -34,12 +29,16 @@ eclipse/eclipse -clean -consoleLog -data ~/workspace
 **Do not begin the next steps until this step is**
 **complete.**
 
+***
+
 In Eclipse, go to “Help->Install new software” and install everything in the categories:
  *  “Eclipse Platform”, 
  * “Eclipse Platform SDK”, 
  * “Eclipse Plugin Development Tools”. 
 Wait until everything has been
 installed and restart the IDE (this should take 5-6 minutes).
+
+***
 
 ## Download SpartanRefactoring
  Clone the project’s repository to your computer:
@@ -67,6 +66,7 @@ dependencies were successfully installed.
 
 ## Run configuration
 Create the run configuration:
+
 1. Go to “Run→Run configurations...”
 
 2. Select “Eclipse Application” and click on the little “New” icon button above it to create a new
