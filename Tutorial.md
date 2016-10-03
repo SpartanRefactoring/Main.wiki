@@ -1,4 +1,3 @@
-#Tutorial
 This is a short tutorial, teaches how to install and use the plugin. You can post installation or usage issues on https://github.com/SpartanRefactoring/Spartanizer/issues.
 
 ##Quick start
