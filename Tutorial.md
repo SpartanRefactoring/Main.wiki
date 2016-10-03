@@ -63,5 +63,3 @@ Class MyClass {
 
 ###Problems view
 The spartanization suggestions can be view in the `problems` tab in the lower eclipse window. The suggestions are considered as `info` markers, and `right click->Laconize..` offers the same menu as the main spartanization menu (see above).
-
-[Written by Ori Roth]
