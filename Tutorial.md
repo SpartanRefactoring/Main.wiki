@@ -63,7 +63,7 @@ Class MyClass {
 
 ###Quick access to Spartanize current window
 You can perform spartanization process on the active window using the methods described above, but also using:
-* Button on the upper menu bar: ![Spartanization button](https://postimg.org/image/8vc6gjdzl/)
+* Button on the upper menu bar: ![](https://postimg.org/image/8vc6gjdzl/)
 * Keyboard shortcut `ctrl+5`.
 
 ###Problems view
