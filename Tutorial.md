@@ -61,5 +61,10 @@ Class MyClass {
 }
 ```
 
+###Quick access to Spartanize current window
+You can perform spartanization process on the active window using the methods described above, but also using:
+* Button on the upper menu bar: ![Spartanization button](https://postimg.org/image/8vc6gjdzl/)
+* Keyboard shortcut `ctrl+5`.
+
 ###Problems view
 The spartanization suggestions can be view in the `problems` tab in the lower eclipse window. The suggestions are considered as `info` markers, and `right click->Laconize..` offers the same menu as the main spartanization menu (see above).
