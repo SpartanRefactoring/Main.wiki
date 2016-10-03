@@ -6,7 +6,8 @@ This is a short tutorial, teaching how to install and use the plugin. You can po
  * Drag installation button to eclipse's window
  * install the plugin
 2. Choose `Refactor->Laconize..->Tips on/off`
-3. Spartanization suggestions should appear on your screen within a few minutes.
+3. Tips for spartanizing your code should appear in the `problems` view  within a few minutes.
+ - Be sure to configure the `problems` view so that it shows also `info` (default is `warnings` and `errors` only)
 
 ##User interface
 The key for efficient and productive work with the plugin is understanding it's various UI features.
@@ -47,7 +48,7 @@ The main feature of the plugin is marking code with spartanization suggestion. A
  */
 Class MyClass {
 
-  // suggestions are disabled here
+  // tips are disabled here
 
   /**
     * My cool inner class.
@@ -55,7 +56,7 @@ Class MyClass {
     */
   Class MyInnerClass {
 
-    // suggestions are enabled here
+    // tips are enabled here
 
   }
 }
@@ -67,4 +68,4 @@ You can perform spartanization process on the active window using the methods de
 * Keyboard shortcut `ctrl+5`.
 
 ###Problems view
-The spartanization suggestions can be view in the `problems` tab in the lower eclipse window. The suggestions are considered as `info` markers, and `right click->Laconize..` offers the same menu as the main spartanization menu (see above).
+The spartanization tips can be view in the `problems` tab in the lower eclipse window. The suggestions are considered as `info` markers, and `right click->Laconize..` offers the same menu as the main spartanization menu (see above).
