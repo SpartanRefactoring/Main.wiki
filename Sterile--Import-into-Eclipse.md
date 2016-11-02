@@ -44,7 +44,7 @@ installed and restart the IDE (this should take 5-6 minutes).
  Clone the project’s repository to your computer:
 
 ```
-git clone git@github.com:SpartanRefactoring/spartan-refactoring.git`
+git clone git@github.com:SpartanRefactoring/Spartanizer.git
 ```
 
 ##  Import from Eclipse as Maven Project 
