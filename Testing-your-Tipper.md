@@ -1,4 +1,3 @@
-# Testing your Tipper
 After completing your cool new `Tipper`, you ask yourselves how to test it. As you know we are working in a TDD methodology, so running your pre-written tests would be a good idea.
 
 But it is sometimes easier to check your newly created `Tipper` in a real environment, i.e. as part of the plugin run by eclipse. That way you can:
