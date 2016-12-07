@@ -11,7 +11,7 @@ So how does eclipse allow us to debug our plugin? It opens a _new_ eclipse windo
 _Configurations instructions:_
 - In the eclipse top menu, go to `Run`->`Run configurations...`
 - Enter `Eclipse Application`->`Eclipse Application`
-- Choose `run an application`
+- Choose `run an application` and make sure that `org.eclipse.ui.ide.workbench` is selected in the combobox to the right.
 - Press `Run` button at the bottom of the configuration window
 - A new eclipse window should be open after a few seconds
 
