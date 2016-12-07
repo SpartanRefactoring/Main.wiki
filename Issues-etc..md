@@ -1,4 +1,5 @@
-A good issue is an issue that
+# A good issue is an issue that
+
 1. Has a descriptive set of labels.
 2. Has a definite milestone.
 3. Has the right number of assignees. 
@@ -6,7 +7,8 @@ A good issue is an issue that
 5. Easy to know when the issue is done.
 6. Has concrete deliverabels.
 
-Issue smells:
+# Issue smells:
+
 1. more than 2 assignees.
 1. No milestone
 1. No labels.
