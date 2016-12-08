@@ -1,4 +1,3 @@
-### Quality Assurance and Project Standard
 Our _Project Standard and Quality Assurance_ includes the following rules:
 * NO @Ignore on single tests. 
 * Using library iz/az/lisp/step
