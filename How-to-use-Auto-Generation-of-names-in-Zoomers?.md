@@ -1,3 +1,24 @@
+# What is auto generation of names and when to use it?
+In the Athenizer project, we would like to extract expressions into variables. For example:
+```
+int pow(int x) {
+    return x*x;
+}
+int y = f(pow(x));
+```
+Should become to:
+```
+int pow(int x) {
+    return x*x;
+}
+int i1 = pow(x);
+int y = f(i1);
+```
+
+But, without name generation, we could have never know that `i1` is a free identifier. 
+So, whenever we need to create a new variable, we will use the name generation first, get a new free identifier which its name related to the type of the new variable, and then create that variable.
+
+# How to use auto generation
 Let us denote the ASTNode we are working on by ¢.
 
 1. Import `il.org.spartan.spartanizer.java.namespace`
