@@ -3,7 +3,7 @@
 **Now:** a preferences page per project, allowing users to enable/disable specific tippers. The preferences are stored in an XML file, thus preferences are shared through GIT (or any other source share in use).
 
 # How to use?
-Right click project -> Refactor -> Spartanization preferences.
+Right click project -> Refactor -> Spartanization preferences. Then check/uncheck tippers/categories, and click OK button. The changes should be apply after a few moments.
 
 # What more should be done?
 * Users should be able to access a project's preferences through the main preferences page.
