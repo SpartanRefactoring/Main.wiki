@@ -14,4 +14,4 @@ Connect to user `mittelman@cs.technion.ac.il` in the Eclipse marketplace online 
 * Spartan Refactoring files: `cd /var/www/html/spartan`.
 * Secret key for server: in bitbucket project webhook.
 
-Current admin: @OriRoth
+Current admin: [Ori Roth](https://github.com/OriRoth)
