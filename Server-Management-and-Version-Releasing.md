@@ -7,11 +7,11 @@ Look at readme in the [Spartan Update Site](https://bitbucket.org/mittelmania/sp
 Connect to user `mittelman@cs.technion.ac.il` in the Eclipse marketplace online site, then edit Spartan Refactoring project as you will.
 
 ## How to maintain the server?
-Server: ssdl-mit.cs.technion.ac.il
-Users: you should ask an admin to register you as a new user in the server in order to access it properly.
-Add a new user (for admins): `sudo adduser <user name>`.
-Root user: `sudo user linux`.
-Spartan Refactoring files: `cd /var/www/html/spartan`.
-Secret key for server: in bitbucket project webhook.
+* Server: ssdl-mit.cs.technion.ac.il
+* Users: you should ask an admin to register you as a new user in the server in order to access it properly.
+* Add a new user (for admins): `sudo adduser <user name>`.
+* Root user: `sudo user linux`.
+* Spartan Refactoring files: `cd /var/www/html/spartan`.
+* Secret key for server: in bitbucket project webhook.
 
 Current admin: @OriRoth
