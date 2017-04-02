@@ -15,7 +15,7 @@ Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, 
 * [Ternarization](https://github.com/SpartanRefactoring/Spartanizer/wiki/Ternarization)
 * [Variable elimination](https://github.com/SpartanRefactoring/Spartanizer/wiki/Variable-elimination)
 * [Variable naming](https://github.com/SpartanRefactoring/Spartanizer/wiki/Variable-naming)
-* [Spartanization site](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Spartan-Programming)
+* [Spartanization site](https://www.spartan.org.il/)
 #### Examples
 * [C language](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-programming---C-example)
 * [Java](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-programming---Java-example)
