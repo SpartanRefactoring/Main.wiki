@@ -1,6 +1,6 @@
 Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, developers' notes and useful information about Spartanization.
 
-## User manual
+## User Manual
 * [Installation instructions](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-instructions)
 * [Tutorial](https://github.com/SpartanRefactoring/Spartanizer/wiki/Tutorial)
 * [[Zoomer]]
@@ -20,7 +20,7 @@ Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, 
 * [C language](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-programming---C-example)
 * [Java](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-programming---Java-example)
 
-## Developer manual
+## Developer Manual
 #### How to start?
 * [Joining develop team!](https://github.com/SpartanRefactoring/Spartanizer/wiki/Joining-The-Project)
 * [Import project to Eclipse](https://github.com/SpartanRefactoring/Spartanizer/wiki/Sterile--Import-into-Eclipse)
@@ -35,5 +35,5 @@ Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, 
 #### Tools
 * [Eclipse' AST library](https://github.com/SpartanRefactoring/Spartanizer/wiki/AST-Library)
 * [Eclipse tips and tricks](https://github.com/SpartanRefactoring/Spartanizer/wiki/Some-Eclipse-Tips-&-Tricks)
-#### External Projects and Hardware
+#### External projects and hardware
 * [Server management and version releasing](https://github.com/SpartanRefactoring/Spartanizer/wiki/Server-Management-and-Version-Releasing)
