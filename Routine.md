@@ -1,0 +1,4 @@
+Routines, also known as subroutines (in e.g., [Fortran](https://en.wikipedia.org/wiki/Fortran)), procedures (in languages such as [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language))), functions (in e.g., C and other brace family languages), subprograms, etc., are the main abstraction mechanism of the imperative paradigm. There are two kinds of routines:
+
+* Returning value, such as Pascal's functions. The abstraction metaphor of these is that of operators such as + used in expressions.
+* Non-returning value, such as void functions in brace family languages. The abstraction metaphor of these is that of statements.
