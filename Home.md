@@ -1,4 +1,4 @@
-Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, developers' notes and useful information about Spartanization.
+Welcome to the Spartanizer wiki! Here you will find plugin tutorials, theoretical discussions and developers notes.
 
 ## User Manual
 * [What is the Spartanizer?](https://github.com/SpartanRefactoring/Spartanizer#spartanizer-huh)
