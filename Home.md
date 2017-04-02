@@ -10,6 +10,7 @@ Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, 
 * [Parameters](https://github.com/SpartanRefactoring/Spartanizer/wiki/Parameters)
 * [Readability](https://github.com/SpartanRefactoring/Spartanizer/wiki/Readability)
 * [Routines](https://github.com/SpartanRefactoring/Spartanizer/wiki/Routine)
+* [Ternarization](https://github.com/SpartanRefactoring/Spartanizer/wiki/Ternarization)
 * [Spartanization site](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Spartan-Programming)
 #### Code Metrics
 * [Character count](https://github.com/SpartanRefactoring/Spartanizer/wiki/Character-count)
@@ -22,9 +23,11 @@ Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, 
 ## Developer manual
 #### How to start?
 * [Joining develop team!](https://github.com/SpartanRefactoring/Spartanizer/wiki/Joining-The-Project)
+* [Import project to Eclipse](https://github.com/SpartanRefactoring/Spartanizer/wiki/Sterile--Import-into-Eclipse)
 #### Methodology
 * [Work with GIT](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-Git-How-To)
 * [Coding standards](https://github.com/SpartanRefactoring/Spartanizer/wiki/Coding-Standards)
+* [Testing](https://github.com/SpartanRefactoring/Spartanizer/wiki/Testing)
 * [Plugin debuging](https://github.com/SpartanRefactoring/Spartanizer/wiki/Debugging-your-Tipper)
 * [Issues policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Issues-etc.)
 * [QA policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Quality-Assurance-and-Project-Standard)
