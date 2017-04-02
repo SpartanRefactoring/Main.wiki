@@ -1,1 +1,0 @@
-### See: [Spartan Programming](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Spartan-Programming)

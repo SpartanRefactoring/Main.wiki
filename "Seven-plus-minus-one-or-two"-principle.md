@@ -1,3 +1,0 @@
-The "seven plus/minus one or two principles" predicates that any system that interacts with more than about seven (plus/minus one or two) other systems is hard to understand and therefore likely to collapse due to complexity. The principle traces back to a paper entitled "[The Magical Number Seven, Plus or Minus Two](https://en.wikipedia.org/wiki/The_Magical_Number_Seven,_Plus_or_Minus_Two)".
-
-Complexity due to high fan out can be tackled by applying the Hierarchical organization rule, letting each software system decompose into seven plus or minus one or two subsystems. Still, the Babylonian tower principle sets a limit to the number of levels that can be effectively used in a such an organization.
