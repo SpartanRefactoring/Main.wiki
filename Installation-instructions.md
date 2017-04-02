@@ -48,3 +48,40 @@ to run it as an Eclipse Application.
    been built successfully.
 
 ## Building the project:
+### Getting started:
+1. First of all, it is recommended (but not required) that you have the standard working environment for this project:
+ 
+*  [Ubuntu Linux](https://www.ubuntu.com/download/desktop)
+* [ Eclipse Neon](https://www.eclipse.org/downloads/eclipse-packages/) or higher
+* Java 8 Programming
+* Formatting conventions
+* Spartan programming
+* Fixed cleanup routine
+* Highest level of warning settting
+* Git command line
+
+2. You will have to clone the github repo:
+```
+git clone https://github.com/SpartanRefactoring/Spartanizer.git
+```
+3. In Eclipse, go to “File->Import->Existing Maven Project” and choose the **`SpartanRefactoring`** directory
+(not the parent directory“spartan-refactoring”! Ensure that specifies `il.org.spartan.refactoring`” in the
+installation window, without `.parent`).
+4. In Eclipse, go to “Help->Install new software” and install everything in the categories:
+ *  “Eclipse Platform”, 
+ * “Eclipse Platform SDK”, 
+ * “Eclipse Plugin Development Tools”. 
+Wait until everything has been installed and restart the IDE.
+**This step is important in order for the project to be built without errors!**
+That's it! you can run the project unit tests, or run as a plugin, both described below and both will also build the project automatically.
+### Running the plugin:
+1. right click on the project folder
+2. click on “Run as -> Eclipse application”
+3. enjoy
+### Running the unit tests:
+1. right click on the project folder
+2. click on “Run as ->Junit Test”
+3. enjoy
+
+Good Luck 😄 
+ 
