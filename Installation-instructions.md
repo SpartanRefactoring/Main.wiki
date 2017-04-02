@@ -1,0 +1,50 @@
+# Install Me:
+## First things first:
+- Installation button (drag to your eclipse workspace)
+<a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2617709" class="drag" title="Drag to your running Eclipse workspace to install Spartan Refactoring"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install Spartan Refactoring" /></a>
+- This plugin's <a href="https://www.google.co.il/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwj7p7iPwL7PAhUrI8AKHW87AVsQFggaMAA&url=https%3A%2F%2Fmarketplace.eclipse.org%2Fcontent%2Fspartan-refactoring-0&usg=AFQjCNFaOBCLW8-CKYYnfLFCjakdWM1qjA&sig2=Z1zbbkq96-iECkhmMf5Qcw&bvm=bv.134495766,d.ZGg">page on market place</href>
+Just Drag&Drop to your eclipse IDE and follow the instructions that will pop
+### Installing from a jar file
+1. Download the jar file from the latest [Release].
+2. Close Eclipse.
+3. Put the jar file in eclipse/dropin folder.
+4. Start Eclipse. 
+
+## Compiling from source
+#### Using Maven and Git in command line(recommended)
+By assuming that the current directory is at relative path "?", Clone the repository by:
+
+```
+git clone https://github.com/SpartanRefactoring/Spartanizer.git
+```
+After cloning the repository, go into the ?/Spartanizer/SpartanRefactoring
+directory and execute:
+
+```
+mvn package
+```
+The packaged plug-in (.jar file) will be created in the
+`?/Spartanizer/SpartanRefactoring/target` directory.
+Copy the .jar file into your eclipse directory, Eclipse/dropins or plugins, and
+run Eclipse.
+
+#### From inside Eclipse
+
+1. Open Eclipse and go to "*Install New Software...*". From the list of install
+   sites, pick *The Eclipse Project Updates* and make sure you've installed all
+   the items from the categories **Eclipse Platform**, **Eclipse Platform SDK**
+   and **Eclipse Plugin Development Tools**. Failure to install one of these
+   will result in import errors.
+
+2. Create a *run configuration* by running the project (Ctrl+F11), then elect
+to run it as an Eclipse Application.
+    * If a new instance of Eclipse doesn't launch, open the run configurations
+    for the project and make sure that in the *Program to Run* box, "Run a
+    product" is selected and the box next to it says
+    "org.eclipse.platform.ide".
+
+3. Go to *File -> Export...*. Under the *Plug-in Development category*, choose
+   the *Deployable plug-ins and fragments*, and continue until the plug-in has
+   been built successfully.
+
+## Building the project:
