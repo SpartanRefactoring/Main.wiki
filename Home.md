@@ -6,6 +6,7 @@ Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, 
 
 ## Theoretical Background
 * [Spartanization site](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Spartan-Programming)
+* [Spartan programming](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-Programming)
 * [Naming rules](https://github.com/SpartanRefactoring/Spartanizer/wiki/Naming-Rules)
 * [Parameters](https://github.com/SpartanRefactoring/Spartanizer/wiki/Parameters)
 * [Readability](https://github.com/SpartanRefactoring/Spartanizer/wiki/Readability)
@@ -19,11 +20,13 @@ Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, 
 #### How to start?
 * [Joining develop team!](https://github.com/SpartanRefactoring/Spartanizer/wiki/Joining-The-Project)
 #### Methodology
+* [Work with GIT](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-Git-How-To)
 * [Coding standards](https://github.com/SpartanRefactoring/Spartanizer/wiki/Coding-Standards)
 * [Plugin debuging](https://github.com/SpartanRefactoring/Spartanizer/wiki/Debugging-your-Tipper)
 * [Issues policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Issues-etc.)
 * [QA policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Quality-Assurance-and-Project-Standard)
 #### Tools
 * [Eclipse' AST library](https://github.com/SpartanRefactoring/Spartanizer/wiki/AST-Library)
+* [Eclipse tips and tricks](https://github.com/SpartanRefactoring/Spartanizer/wiki/Some-Eclipse-Tips-&-Tricks)
 #### External Projects and Hardware
 * [Server management and version releasing](https://github.com/SpartanRefactoring/Spartanizer/wiki/Server-Management-and-Version-Releasing)
