@@ -21,7 +21,7 @@ Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, 
 * [C language](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-programming---C-example)
 * [Java](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-programming---Java-example)
 
-## Developer Manual
+## Developer Guide
 #### How to start?
 * [Joining develop team!](https://github.com/SpartanRefactoring/Spartanizer/wiki/Joining-The-Project)
 * [Import project to Eclipse](https://github.com/SpartanRefactoring/Spartanizer/wiki/Sterile--Import-into-Eclipse)
