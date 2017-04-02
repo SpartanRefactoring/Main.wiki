@@ -5,16 +5,19 @@ Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, 
 * [Spartanizer preferences page](https://github.com/SpartanRefactoring/Spartanizer/wiki/New-Preferences-Mechanism-(Beta))
 
 ## Theoretical Background
-* [Spartanization site](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Spartan-Programming)
 * [Spartan programming](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-Programming)
 * [Naming rules](https://github.com/SpartanRefactoring/Spartanizer/wiki/Naming-Rules)
 * [Parameters](https://github.com/SpartanRefactoring/Spartanizer/wiki/Parameters)
 * [Readability](https://github.com/SpartanRefactoring/Spartanizer/wiki/Readability)
 * [Routines](https://github.com/SpartanRefactoring/Spartanizer/wiki/Routine)
+* [Spartanization site](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Spartan-Programming)
 #### Code Metrics
 * [Character count](https://github.com/SpartanRefactoring/Spartanizer/wiki/Character-count)
 * [Horizontal complexity](https://github.com/SpartanRefactoring/Spartanizer/wiki/Horizontal-complexity)
 * [Tokens count](https://github.com/SpartanRefactoring/Spartanizer/wiki/Number-of-Tokens)
+#### Examples
+* [C language](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-programming---C-example)
+* [Java](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-programming---Java-example)
 
 ## Developer manual
 #### How to start?
