@@ -1,1 +1,1 @@
-Current admin: [Yossi Gil](https://github.com/yossigil)
+Admin: [Yossi Gil](https://github.com/yossigil)
