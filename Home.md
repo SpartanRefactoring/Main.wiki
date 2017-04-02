@@ -7,7 +7,7 @@ Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, 
 ## Theoretical Background
 * [Spartanization site](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Spartan-Programming)
 * [Naming rules](https://github.com/SpartanRefactoring/Spartanizer/wiki/Naming-Rules)
-### Code Metrics
+#### Code Metrics
 * [Character count](https://github.com/SpartanRefactoring/Spartanizer/wiki/Character-count)
 * [Horizontal complexity](https://github.com/SpartanRefactoring/Spartanizer/wiki/Horizontal-complexity)
 * [Tokens count](https://github.com/SpartanRefactoring/Spartanizer/wiki/Number-of-Tokens)
