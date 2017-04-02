@@ -2,6 +2,7 @@ Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, 
 
 ## User manual
 * [Installation instructions](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-instructions)
+* [Tutorial](https://github.com/SpartanRefactoring/Spartanizer/wiki/Tutorial)
 * [Spartanizer preferences page](https://github.com/SpartanRefactoring/Spartanizer/wiki/New-Preferences-Mechanism-(Beta))
 
 ## Theoretical Background
@@ -11,11 +12,9 @@ Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, 
 * [Readability](https://github.com/SpartanRefactoring/Spartanizer/wiki/Readability)
 * [Routines](https://github.com/SpartanRefactoring/Spartanizer/wiki/Routine)
 * [Ternarization](https://github.com/SpartanRefactoring/Spartanizer/wiki/Ternarization)
+* [Variable elimination](https://github.com/SpartanRefactoring/Spartanizer/wiki/Variable-elimination)
+* [Variable naming](https://github.com/SpartanRefactoring/Spartanizer/wiki/Variable-naming)
 * [Spartanization site](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Spartan-Programming)
-#### Code Metrics
-* [Character count](https://github.com/SpartanRefactoring/Spartanizer/wiki/Character-count)
-* [Horizontal complexity](https://github.com/SpartanRefactoring/Spartanizer/wiki/Horizontal-complexity)
-* [Tokens count](https://github.com/SpartanRefactoring/Spartanizer/wiki/Number-of-Tokens)
 #### Examples
 * [C language](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-programming---C-example)
 * [Java](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-programming---Java-example)
@@ -31,6 +30,7 @@ Welcome to the Spartanizer wiki! Here you will find the Eclipse plugin's guide, 
 * [Plugin debuging](https://github.com/SpartanRefactoring/Spartanizer/wiki/Debugging-your-Tipper)
 * [Issues policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Issues-etc.)
 * [QA policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Quality-Assurance-and-Project-Standard)
+* [Auxiliary libraries](https://github.com/SpartanRefactoring/Spartanizer/wiki/The-auxiliary-layer-to-use-AST-library)
 #### Tools
 * [Eclipse' AST library](https://github.com/SpartanRefactoring/Spartanizer/wiki/AST-Library)
 * [Eclipse tips and tricks](https://github.com/SpartanRefactoring/Spartanizer/wiki/Some-Eclipse-Tips-&-Tricks)
