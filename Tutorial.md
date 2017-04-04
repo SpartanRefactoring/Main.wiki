@@ -2,7 +2,7 @@ This is a short tutorial, teaching how to install and use the plugin. You can po
 
 ## Quick start
 1. Install the plugin (more in [Installation Instructions](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-Instructions)):
- * go to https://marketplace.eclipse.org/content/spartan-refactoring-0
+ * go to [Spartan Refactoring Eclipse Marketplace page](https://marketplace.eclipse.org/content/spartan-refactoring-0)
  * Drag installation button to eclipse's window
  * install the plugin
 2. Choose `Refactor->Laconize..->Tips on/off`
