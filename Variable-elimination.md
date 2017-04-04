@@ -1,6 +1,6 @@
 The rationale behind the [Spartan programming](https://github.com/SpartanRefactoring/spartan-refactoring/wiki/Spartan-Programming)'s desire to eliminate variables is that every variable places a burden on both the reader and the writer.
 
-1. Each variable has a name. The code writer must spend precious mental effort on picking a good name for the variable. The code reader must spend similar effort in figuring out the intention of the reader from the name.
+1. Each variable has a name. The code writer must spend precious mental effort on picking a good name for the variable. The code reader must spend similar effort in figuring out the intention of the writer from the name.
 2. Variables tend to change. The code writer must invest resources in making sure that the variable is changed only when it is supposed to. The code reader must work out the set of locations that may change the variable, and understand the nature of these changes.
 3. Variables may be used by the code. The code writer must define a role for that variable which suggests where that variable may be read. The code reader must understand that role, and to properly appreciate that role, he must work out the list of code locations in which the variable may be read.
 
