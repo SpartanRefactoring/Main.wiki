@@ -2,7 +2,7 @@
 
 ## Coding Patterns:
 ### Tippers and Bloaters should:
-* both have examples which are also translated to tests automatically
+* both have minimal examples (with linebreaks) which are also translated to tests automatically
 * have a short description so it can be used in the GUI (A tipper that can't have a short description is probably not a good one)
 * not use List functions, but use the implemented utilities instead
 * follow the pattern of at least two parts - checking part and action part
