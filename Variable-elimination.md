@@ -90,6 +90,7 @@ Many routines define a variable to store their result. This variable can often b
 
 Consider for example the following simple function, designed to check if a given token is in a list of keywords.
 
+```java
 private boolean isKeyword(String token, String[] keywords) {
     boolean result = false;
     for (int i = 0; i < keywords.length; i++)
@@ -97,6 +98,7 @@ private boolean isKeyword(String token, String[] keywords) {
             result = true;
     return result;
 }
+```
 
 By returning the result as soon as we find it, we can eliminate variable `result`. The resulting function is not only shorter but also a bit more efficient.
 
