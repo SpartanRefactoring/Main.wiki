@@ -5,6 +5,7 @@ This is a short tutorial, teaching how to install and use the plugin. You can po
  * go to https://marketplace.eclipse.org/content/spartan-refactoring-0
  * Drag installation button to eclipse's window
  * install the plugin
+ (more in [Installation Instructions](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-Instructions)
 2. Choose `Refactor->Laconize..->Tips on/off`
 3. Tips for spartanizing your code should appear in the `problems` view  within a few minutes.
  - Be sure to configure the `problems` view so that it shows also `info` (default is `warnings` and `errors` only)
