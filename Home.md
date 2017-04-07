@@ -29,7 +29,6 @@ Welcome to the Spartanizer wiki! Here you will find plugin tutorials, theoretica
 * [Work with GIT](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-Git-How-To)
 * [Coding standards](https://github.com/SpartanRefactoring/Spartanizer/wiki/Coding-Standards)
 * [Testing](https://github.com/SpartanRefactoring/Spartanizer/wiki/Testing)
-* [Fixing Build Errors](https://github.com/SpartanRefactoring/Spartanizer/wiki/Fixing-Build-Errors---Travis)
 * [Plugin debuging](https://github.com/SpartanRefactoring/Spartanizer/wiki/Debugging-your-Tipper)
 * [Issues policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Issues-etc.)
 * [QA policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Quality-Assurance-and-Project-Standard)
@@ -37,5 +36,6 @@ Welcome to the Spartanizer wiki! Here you will find plugin tutorials, theoretica
 #### Tools
 * [Eclipse' AST library](https://github.com/SpartanRefactoring/Spartanizer/wiki/AST-Library)
 * [Eclipse tips and tricks](https://github.com/SpartanRefactoring/Spartanizer/wiki/Some-Eclipse-Tips-&-Tricks)
+  * [Fixing Build Errors](https://github.com/SpartanRefactoring/Spartanizer/wiki/Fixing-Build-Errors---Travis)
 #### External projects and hardware
 * [Server management and version releasing](https://github.com/SpartanRefactoring/Spartanizer/wiki/Server-Management-and-Version-Releasing)
