@@ -36,6 +36,6 @@ Welcome to the Spartanizer wiki! Here you will find plugin tutorials, theoretica
 #### Tools
 * [Eclipse' AST library](https://github.com/SpartanRefactoring/Spartanizer/wiki/AST-Library)
 * [Eclipse tips and tricks](https://github.com/SpartanRefactoring/Spartanizer/wiki/Some-Eclipse-Tips-&-Tricks)
-  * [Fixing Build Errors](https://github.com/SpartanRefactoring/Spartanizer/wiki/Fixing-Build-Errors---Travis)
+  * [Fixing Travis build errors](https://github.com/SpartanRefactoring/Spartanizer/wiki/Fixing-Build-Errors---Travis)
 #### External projects and hardware
 * [Server management and version releasing](https://github.com/SpartanRefactoring/Spartanizer/wiki/Server-Management-and-Version-Releasing)
