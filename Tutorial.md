@@ -13,16 +13,15 @@ This is a short tutorial, teaching how to install and use the plugin. You can po
 The key for efficient and productive work with the plugin is understanding it's various UI features.
 
 ### Main menu
-The main spartanization menu can be found under `Refactor->Laconize..`:
-* `Refactor->Laconize..->active window`: preforms spartanization on active window.
-* `Refactor->Laconize..->entire project`: preforms spartanization on the entire project (could take a few moments).
-* `Refactor->Laconize..->Tips on/off`: enables/disables spartanization suggestions for current project.
-* `Refactor->Laconize..->Refresh all projects (slow)`: refreshes all project, while rebuilding spartanization suggestions.
-* `Refactor->Laconize..->Apply spartanization nature to all projects`: enables spartanization suggestions in all projects.
+The main spartanization menu can be found under `Spartanizer->Spartanize...`:
+* `Spartanizer->Spartanize...->current selection`: preforms spartanization on the text currently selected.
+* `Spartanizer->Spartanize...->active window`: preforms spartanization on active window.
+* `Spartanizer->Spartanize...->entire project`: preforms spartanization on the entire project (could take a few moments).
+* `Spartanizer->Spartanize...->Refresh all projects (slow)`: refreshes all project, while rebuilding spartanization suggestions.
+* `Spartanizer->Preferences...`: [Spartanizer preferences](https://github.com/SpartanRefactoring/Spartanizer/wiki/New-Preferences-Mechanism-(Beta))
 
 ##### Notes
 * Spartanizing entire project means preforming major textual changes. Currently there is no way of reverting this process, though `ctrl+z` is available (for files that were open during the spartanization process).
-* Keep in mind the suggestions will be built for a project only after it refreshed, so consider using `Refactor->Laconize..->Refresh all projects (slow)` right after `Refactor->Laconize..->Apply spartanization nature to all projects`.
 
 ### Marker resolutions
 The main feature of the plugin is marking code with spartanization suggestion. A short description of the suggestion will be shown upon hovering the cursor over the marker, followed by the following resolution options:
