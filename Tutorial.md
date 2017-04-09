@@ -26,16 +26,14 @@ The main spartanization menu can be found under `Spartanizer->Spartanize...`:
 ### Marker resolutions
 The main feature of the plugin is marking code with spartanization suggestion. A short description of the suggestion will be shown upon hovering the cursor over the marker, followed by the following resolution options:
 * `Apply`: apply suggestion for the marked code.
-* `Apply after preview`: allow you to inspect the suggestion while comparing the original code with the spartanized one.
-* `Laconize file`: performs spartanization process on the current file.
-* `Laconize function`: same as above, but for containing function.
+* `Laconize function`: performs spartanization process on the containing function (see below).
 * `Laconize class`: same as above, but for containing class.
-* `Apply to enclosing function`: performs the described suggestion for the containing function.
-* `Apply to compilation unit`: same as above, but for the entire file.
+* `Apply to compilation unit`:  performs the described suggestion for the entire file.
 * `Apply to entire project`: same as above, but for the entire project.
-* `Suppress laconize tips on function`: disables spartanization suggestions for the containing function (see below).
+* `Disable tip`: disables all the suggestions the same as the current one.
+* `Suppress spartanization tips on function`: disables spartanization suggestions for the containing function (see below).
 * `Suppress laconize tips on class`: same as above, but for containing class.
-* `Suppress laconize tips on class`: same as above, but for containing file.
+* `Class under construction`: disables spartanization suggestions for the containing class, and adds an `@UnderConstruction` annotation to the class (the user has to define the annotation after choosing that option).
 
 ##### Notes
 * `Laconize X` will preform all kinds of enabled spartanizations, while `Apply to X` will perform only the current suggestion.
@@ -67,4 +65,4 @@ You can perform spartanization process on the active window using the methods de
 * Keyboard shortcut `ctrl+5`.
 
 ### Problems view
-The spartanization tips can be view in the `problems` tab in the lower eclipse window. The suggestions are considered as `info` markers, and `right click->Laconize..` offers the same menu as the main spartanization menu (see above).
+The spartanization tips can be view in the `problems` tab in the lower eclipse window. The suggestions are considered as `info` markers, and `right click->Refactor->Spartanization Preferences` opens the preferences page you can read more about here- [Spartanizer preferences](https://github.com/SpartanRefactoring/Spartanizer/wiki/New-Preferences-Mechanism-(Beta))
