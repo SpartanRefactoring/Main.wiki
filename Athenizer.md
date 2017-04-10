@@ -12,7 +12,12 @@ The main spartanization menu includes Athenizer features as follows:
 
 ### Mouse Wheel Zooming
 The main feature offered by The Athenizer is zooming in/out your code using your mouse wheel.
+
 In order to use this feature you first have to activate it by one of the following ways:
-* pressing `ctrl+alt+d`
-* pressing `ctrl+8`
-* pressing the button: ![athenizer button](https://s16.postimg.org/image/xdlbut1vh/)
+* Pressing `ctrl+alt+d`
+* Pressing `ctrl+8`
+* Pressing the button: ![](https://s22.postimg.org/4nyfy5xvl/Screen_Shot_2017-04-10_at_15.38.11.png) which appears in the upper menu bar.
+
+Note that the next press will deactivate the athenizer's zoomer.
+
+
