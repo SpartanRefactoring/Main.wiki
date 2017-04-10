@@ -15,4 +15,4 @@ The main feature offered by The Athenizer is zooming in/out your code using your
 In order to use this feature you first have to activate it by one of the following ways:
 * pressing `ctrl+alt+d`
 * pressing `ctrl+8`
-* pressing the button: ![athenizer button](https://postimg.org/image/xdlbut1vh/)
+* pressing the button: ![athenizer button](https://s16.postimg.org/image/xdlbut1vh/)
