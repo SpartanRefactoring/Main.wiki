@@ -10,3 +10,4 @@
 * [Issues policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Issues-etc.)
 * [QA policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Quality-Assurance-and-Project-Standard)
 * [Auxiliary libraries](https://github.com/SpartanRefactoring/Spartanizer/wiki/The-auxiliary-layer-to-use-AST-library)
+* [Continuous Integration](https://github.com/SpartanRefactoring/Spartanizer/wiki/Continuous-Integration)
