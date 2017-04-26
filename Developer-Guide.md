@@ -13,3 +13,4 @@
 * [Continuous Integration](https://github.com/SpartanRefactoring/Spartanizer/wiki/Continuous-Integration "Continuous Integration")
 * [Tippers Debugging](https://github.com/SpartanRefactoring/Spartanizer/wiki/Debugging-your-Tipper "Tippers Debugging")
 * [Fixing Build Errors](https://github.com/SpartanRefactoring/Spartanizer/wiki/Fixing-Build-Errors---Travis "Fixing Build Errors")
+* [Issues](https://github.com/SpartanRefactoring/Spartanizer/wiki/Issues-etc. "Issues") 
