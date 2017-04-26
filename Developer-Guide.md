@@ -12,3 +12,4 @@
 * [Auxiliary Libraries](https://github.com/SpartanRefactoring/Spartanizer/wiki/The-auxiliary-layer-to-use-AST-library)
 * [Continuous Integration](https://github.com/SpartanRefactoring/Spartanizer/wiki/Continuous-Integration)
 * [Tippers Debugging](https://github.com/SpartanRefactoring/Spartanizer/wiki/Debugging-your-Tipper)
+* [Fixing Build Errors](https://github.com/SpartanRefactoring/Spartanizer/wiki/Fixing-Build-Errors---Travis "Fixing Build Errors")
