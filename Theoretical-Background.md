@@ -1,0 +1,10 @@
+## Contents
+* [Spartan programming](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-Programming)
+* [Naming rules](https://github.com/SpartanRefactoring/Spartanizer/wiki/Naming-Rules)
+* [Parameters](https://github.com/SpartanRefactoring/Spartanizer/wiki/Parameters)
+* [Readability](https://github.com/SpartanRefactoring/Spartanizer/wiki/Readability)
+* [Routines](https://github.com/SpartanRefactoring/Spartanizer/wiki/Routine)
+* [Ternarization](https://github.com/SpartanRefactoring/Spartanizer/wiki/Ternarization)
+* [Variable elimination](https://github.com/SpartanRefactoring/Spartanizer/wiki/Variable-elimination)
+* [Variable naming](https://github.com/SpartanRefactoring/Spartanizer/wiki/Variable-naming)
+* [Spartanization site](https://www.spartan.org.il/)
