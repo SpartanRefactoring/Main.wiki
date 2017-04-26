@@ -1,11 +1,3 @@
-This project was conceived as an academic project in the [Technion - Israel
-Institute of Technology], and was later developed for several years by
-different students and members of the Computer Science faculty.
-
-The refactorings made by this plug-in are based on the concept of Spartan
-Programming, which suggests guidelines for writing short, clean code. There's a
-lot of reading material on the subject in the [project wiki].
-
 ## Stable version
 ### Installing from a jar file
 1. Download the jar file from the latest [Release].
