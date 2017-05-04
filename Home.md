@@ -29,7 +29,7 @@ Welcome to the Spartanizer wiki! Here you will find plugin tutorials, theoretica
 * [Work with GIT](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-Git-How-To)
 * [Coding standards](https://github.com/SpartanRefactoring/Spartanizer/wiki/Coding-Standards)
 * [Testing](https://github.com/SpartanRefactoring/Spartanizer/wiki/Testing)
-* [Plugin debuging](https://github.com/SpartanRefactoring/Spartanizer/wiki/Debugging-your-Tipper)
+* [Plugin debugging](https://github.com/SpartanRefactoring/Spartanizer/wiki/Debugging-your-Tipper)
 * [Issues policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Issues-etc.)
 * [QA policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Quality-Assurance-and-Project-Standard)
 * [Auxiliary libraries](https://github.com/SpartanRefactoring/Spartanizer/wiki/The-auxiliary-layer-to-use-AST-library)
