@@ -47,7 +47,21 @@ installed and restart the IDE (this should take 5-6 minutes).
 git clone git@github.com:SpartanRefactoring/Spartanizer.git
 ```
 
-##  Import from Eclipse as Maven Project 
+##  Import from Eclipse as Gradle Project 
+1. You may be required to download the updated version of the Eclipse gradle plugin:
+Help -> Install new software -> add -> Name=Gradle, Location=http://download.eclipse.org/buildship/updates/e46/releases/2.x 
+then:
+Help -> Installation details -> left click "Buildship: eclipse plugins for Gradle" -> Update
+
+2. In Eclipse, go to “File->Import->Existing Gradle Project” and choose the `Main` directory
+(not the parent directory“spartan-refactoring”! 
+
+3. Let Eclipse download and import all the required dependencies (including Eclipse Tycho). This may
+take a few minutes if done for the first time (Maven caches packages in the `~/.m2/repository`).
+Restart Eclipse if necessary.
+
+
+##  Import from Eclipse as Maven Project - not needed if used gradle already
  1. In Eclipse, go to “File->Import->Existing Maven Project” and choose the `SpartanRefactoring` directory
 (not the parent directory“spartan-refactoring”! Ensure that specifies `il.org.spartan.refactoring`” in the
 installation window, without `.parent`).
