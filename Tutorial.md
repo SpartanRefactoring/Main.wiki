@@ -58,6 +58,7 @@ Class MyClass {
   }
 }
 ```
+* The Java compiler for your project should set "enable Javadoc processing" in order for it to work.
 
 ### Quick access to Spartanize current window
 You can perform spartanization process on the active window using the methods described above, but also using:
