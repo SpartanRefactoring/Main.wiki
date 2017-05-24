@@ -27,7 +27,7 @@ then:
 Help -> Installation details -> left click "Buildship: eclipse plugins for Gradle" -> Update
 
 2. In Eclipse, go to “File->Import->Existing Gradle Project” and choose the `Main` directory
-(not the parent directory“spartan-refactoring”! 
+(not the parent directory“spartan-refactoring”).
 
 3. Let Eclipse download and import all the required dependencies (including Eclipse Tycho). This may
 take a few minutes if done for the first time (Maven caches packages in the `~/.m2/repository`).
