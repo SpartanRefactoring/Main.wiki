@@ -1,4 +1,5 @@
 # Install Me:
+We'll introduce you to 3 ways of downloading The Spartanizer plugin.
 ## First things first:
 This is the easiest and most recommended way to download the plugin.
 - Installation button (drag to your eclipse workspace)
