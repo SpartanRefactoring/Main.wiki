@@ -34,7 +34,7 @@ take a few minutes if done for the first time (Maven caches packages in the `~/.
 Restart Eclipse if necessary.
 
 
-#### From inside Eclipse
+Now, in order to run the plugin:
 
 1. Open Eclipse and go to "*Install New Software...*". From the list of install
    sites, pick *The Eclipse Project Updates* and make sure you've installed all
@@ -42,12 +42,7 @@ Restart Eclipse if necessary.
    and **Eclipse Plugin Development Tools**. Failure to install one of these
    will result in import errors.
 
-2. Create a *run configuration* by running the project (Ctrl+F11), then elect
-to run it as an Eclipse Application.
-    * If a new instance of Eclipse doesn't launch, open the run configurations
-    for the project and make sure that in the *Program to Run* box, "Run a
-    product" is selected and the box next to it says
-    "org.eclipse.platform.ide".
+2. In the package explorer, go to `SpartanizerPlugin`->`plugin`->`Launch-Configurations`, right click `Eclipse Application.launch` and choose `Run As`->`Eclipse Application`.
 
 3. Go to *File -> Export...*. Under the *Plug-in Development category*, choose
    the *Deployable plug-ins and fragments*, and continue until the plug-in has
