@@ -11,22 +11,26 @@ Just Drag&Drop to your eclipse IDE and follow the instructions that will pop
 4. Start Eclipse. 
 
 ## Compiling from source
-#### Using Maven and Git in command line(recommended)
+#### Using Git in command line and Gradle
 By assuming that the current directory is at relative path "?", Clone the repository by:
 
 ```
 git clone https://github.com/SpartanRefactoring/Spartanizer.git
 ```
-After cloning the repository, go into the ?/Spartanizer/SpartanRefactoring
-directory and execute:
+#### Using Git in command line and Gradle
+After cloning the repository, you have to build the gradle project:
+1. You may be required to download the updated version of the Eclipse gradle plugin:
+Help -> Install new software -> add -> Name=Gradle, Location=http://download.eclipse.org/buildship/updates/e46/releases/2.x 
+then:
+Help -> Installation details -> left click "Buildship: eclipse plugins for Gradle" -> Update
 
-```
-mvn package
-```
-The packaged plug-in (.jar file) will be created in the
-`?/Spartanizer/SpartanRefactoring/target` directory.
-Copy the .jar file into your eclipse directory, Eclipse/dropins or plugins, and
-run Eclipse.
+2. In Eclipse, go to “File->Import->Existing Gradle Project” and choose the `Main` directory
+(not the parent directory“spartan-refactoring”! 
+
+3. Let Eclipse download and import all the required dependencies (including Eclipse Tycho). This may
+take a few minutes if done for the first time (Maven caches packages in the `~/.m2/repository`).
+Restart Eclipse if necessary.
+
 
 #### From inside Eclipse
 
