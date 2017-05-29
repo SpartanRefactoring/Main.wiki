@@ -6,11 +6,11 @@ This is the easiest and most recommended way to download the plugin.
 <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2617709" class="drag" title="Drag to your running Eclipse workspace to install Spartan Refactoring"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install Spartan Refactoring" /></a>
 - Just Drag&Drop to your eclipse IDE and follow the instructions that will pop
 - For more info, see the plugin's [page](https://www.google.co.il/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwj7p7iPwL7PAhUrI8AKHW87AVsQFggaMAA&url=https%3A%2F%2Fmarketplace.eclipse.org%2Fcontent%2Fspartan-refactoring-0&usg=AFQjCNFaOBCLW8-CKYYnfLFCjakdWM1qjA&sig2=Z1zbbkq96-iECkhmMf5Qcw&bvm=bv.134495766,d.ZGg) on eclipse marketplace
-[comment]: <>(## Installing from a jar file
-1. Download the jar file from the latest [Release].
-2. Close Eclipse.
-3. Put the jar file in eclipse/dropin folder.
-4. Start Eclipse.) 
+[comment]: <>(## Installing from a jar file)
+[comment]: <>(1. Download the jar file from the latest [Release].)
+[comment]: <>(2. Close Eclipse.)
+[comment]: <>(3. Put the jar file in eclipse/dropin folder.)
+[comment]: <>(4. Start Eclipse.) 
 
 ## Compiling from source
 #### Using Git in command line and Gradle
