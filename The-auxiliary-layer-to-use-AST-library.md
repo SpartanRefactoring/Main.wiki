@@ -54,8 +54,9 @@ The factory is a very important package which includes a couple of .java files t
 It can create different kinds of statements out of existing expressions.
 In order to make things a little bit clearer I'll give an example. Say, you have this line on code: `a=a+b;`
 After extracting 'a' and 'b' as Nodes, subject.java class will help you making a new node, 'a+=b' by two methods:
-`subject.pair(e("a"), e("b")).to(Assignment.Operator.ASSIGN)`
-
+``` java
+subject.pair(e("a"), e("b")).to(Assignment.Operator.ASSIGN)
+```
 Factory of course has other classes such as make that allows you to make different kinds of nodes, such as creating an if without else, creating a null literal node, a string literal etc.
 
 To sum up, this Layer is very easy and comfortable to use, it makes the usage of ASTNode much simpler faster and easier. It will be a good idea to adjust it to the new plugin, and in my opinion its mostly an easy and technical work, as long as we have the ASTNode library, or a similar one for InteliJ.
