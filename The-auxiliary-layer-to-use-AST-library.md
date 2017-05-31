@@ -15,7 +15,7 @@ Using it in InteliJ: the class is a long but its a simple java code that depends
 Basically, this class is supposed to help you with any kind of cast you are trying to make.
 The first part of the class is handling numbers (positive and negative). It consists many methods that accept an expression as a parameter, and has the ability to determine whether its a number, and what type, and if so, the methods return this number in the right type.
 The second part of this class is DownCasts. There is a large number of methods that takes a parameter such as Expression, ASTNode etc, and check if a downcast to a desired type is available. For example, I guess it is very common to check whether an ASTNode is a MethodDecleration. For this, you can use:
- ```
+ ``` java
 public static MethodDeclaration methodDeclaration(final ASTNode $) {
     return $ == null ? null : eval(() -> ((MethodDeclaration) $)).when($ instanceof MethodDeclaration);
   }
