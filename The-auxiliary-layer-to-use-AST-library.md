@@ -1,7 +1,7 @@
 #iz.java
 This is part of a huge layer built above the ASTNode library to make it's use more fluent, easy and intuitive.
 the class contains a large number of mostly simple getters which allows the user to investigate easily the kind of block the plugin is currently checking. For example, if you're looking at a variable deceleration statement and you want to know whether this variable is set to be final, you can use:
-```
+``` java
 static boolean final¢(final VariableDeclarationStatement ¢) {
     return ¢ != null && (Modifier.FINAL & ¢.getModifiers()) != 0;
   }
@@ -29,7 +29,7 @@ This class is more about extracting parts of the code with a purpose or a title,
 Using this class you can extract conditions from loops and if statements, you can extract an operand from an infix Expression or any other similar thing.
 It also gives you the option to get Lists of field's names, or method parameter's names.
 The difference of this class than the other 2 already described above is, that this class can hep you get inner parts of the code, as long as you know the specific type of code you are currently working on.For example, you are able to get a condition out of the for loop, but you have to use a ForStatement type to do that:
-```
+``` java
 public static Expression condition(final ForStatement ¢) {
     return ¢.getExpression();
   }
