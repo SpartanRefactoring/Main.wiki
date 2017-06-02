@@ -1,6 +1,7 @@
 Many times we find ourselves struggling with some complicated, hard for understanding code - not with the Athenizer!   
 Using the Athenizer would convert some code to much more readable equivalent code.  
 Here are a few examples of complicated original code and much simpler athenized code:  
+***
 _Original code:_
 ```
 return precedence.greater(host, inner) || precedence.equal(host, inner) || simple(inner) ? inner : parenthesize(inner);
@@ -13,8 +14,8 @@ if (precedence.greater(host, inner) || precedence.equal(host, inner) || simple(i
 ParenthesizedExpression x1;
 x1 = parenthesize(inner);
 return x1;
-```  
-  
+```
+***
 _Original code:_
 ```
 return iz.nodeTypeEquals(¢, PREFIX_EXPRESSION) ? level((PrefixExpression) ¢)
@@ -68,7 +69,7 @@ if (iz.nodeTypeEquals(¢, NUMBER_LITERAL)) {
 }
 return 0;
 ```  
-  
+***
 _Original code:_
 ```
 final InfixExpression $ = ast.newInfixExpression();
