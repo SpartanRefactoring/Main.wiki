@@ -1,7 +1,8 @@
 Welcome to the Spartanizer wiki! Here you will find plugin tutorials, theoretical discussions and developers notes.
-
-## User Manual
+## Getting Started
 * [What is the Spartanizer?](https://github.com/SpartanRefactoring/Spartanizer#spartanizer-huh)
+* [What is the Athenizer?](https://github.com/SpartanRefactoring/Main/wiki/Athenizer-use-cases-examples)
+## User Manual
 * [Installation instructions](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-instructions)
 * [Tutorial](https://github.com/SpartanRefactoring/Spartanizer/wiki/Tutorial)
 * [[Athenizer]]
