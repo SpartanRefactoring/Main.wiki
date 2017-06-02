@@ -18,57 +18,38 @@ return x1;
 ***
 _Original code:_
 ```
-return iz.nodeTypeEquals(¢, PREFIX_EXPRESSION) ? level((PrefixExpression) ¢)
-    : iz.nodeTypeEquals(¢, PARENTHESIZED_EXPRESSION) ? level(core(¢)) //
-        : iz.nodeTypeEquals(¢, INFIX_EXPRESSION) ? level((InfixExpression) ¢) //
-            : iz.nodeTypeEquals(¢, NUMBER_LITERAL) ? az.bit(az.numberLiteral(¢).getToken().startsWith("-")) //
-                : 0;
+return iz.nodeTypeEquals($, PREFIX_EXPRESSION) ? peel((PrefixExpression) $)
+    : iz.nodeTypeEquals($, PARENTHESIZED_EXPRESSION) ? peel(core($))
+        : iz.nodeTypeEquals($, INFIX_EXPRESSION) ? peel((InfixExpression) $)
+            : iz.nodeTypeEquals($, NUMBER_LITERAL) ? peel((NumberLiteral) $)
+                : $;
 ```
-Would be converted by the Athenizer after some applications to:
+Would be converted by the Athenizer to:
 ```
-if (iz.nodeTypeEquals(¢, PREFIX_EXPRESSION)) {
-  int i1;
-  i1 = level((PrefixExpression) ¢);
-  return i1;
-}
-if (iz.nodeTypeEquals(¢, PARENTHESIZED_EXPRESSION)) {
-  return level(core(¢));
-}
-return iz.nodeTypeEquals(¢, INFIX_EXPRESSION) ? level((InfixExpression) ¢)
-    : iz.nodeTypeEquals(¢, NUMBER_LITERAL) ? az.bit(az.numberLiteral(¢).getToken().startsWith("-")) : 0;
-```
-By applying it even more times we would end up with the code:
-```
-if (iz.nodeTypeEquals(¢, PREFIX_EXPRESSION)) {
-  int i1;
-  i1 = level((PrefixExpression) ¢);
-  return i1;
-}
-if (iz.nodeTypeEquals(¢, PARENTHESIZED_EXPRESSION)) {
-  int i2;
+if (iz.nodeTypeEquals($, PREFIX_EXPRESSION)) {
   Expression x1;
-  x1 = core(¢);
-  i2 = level(x1);
-  return i2;
+  x1 = peel((PrefixExpression) $);
+  return x1;
 }
-if (iz.nodeTypeEquals(¢, INFIX_EXPRESSION)) {
-  int i3;
-  i3 = level((InfixExpression) ¢);
-  return i3;
+if (iz.nodeTypeEquals($, PARENTHESIZED_EXPRESSION)) {
+  Expression x2;
+  Expression x1;
+  x1 = core($);
+  x2 = peel(x1);
+  return x2;
 }
-if (iz.nodeTypeEquals(¢, NUMBER_LITERAL)) {
-  int i4;
-  boolean b1;
-  String s1;
-  NumberLiteral l1;
-  l1 = az.numberLiteral(¢);
-  s1 = l1.getToken();
-  b1 = s1.startsWith("-");
-  i4 = az.bit(b1);
-  return i4;
+if (iz.nodeTypeEquals($, INFIX_EXPRESSION)) {
+  Expression x3;
+  x3 = peel((InfixExpression) $);
+  return x3;
 }
-return 0;
-```  
+if (iz.nodeTypeEquals($, NUMBER_LITERAL)) {
+  Expression x4;
+  x4 = peel((NumberLiteral) $);
+  return x4;
+}
+return $;
+```
 ***
 _Original code:_
 ```
