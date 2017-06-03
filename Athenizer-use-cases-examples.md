@@ -4,20 +4,6 @@ Here are a few examples of complicated original code and much more debuggable at
 ***
 _Original code:_
 ```
-return precedence.greater(host, inner) || precedence.equal(host, inner) || simple(inner) ? inner : parenthesize(inner);
-```
-Would be converted by the Athenizer to:
-```
-if (precedence.greater(host, inner) || precedence.equal(host, inner) || simple(inner)) {
-    return inner;
-}
-ParenthesizedExpression x1;
-x1 = parenthesize(inner);
-return x1;
-```
-***
-_Original code:_
-```
 return iz.nodeTypeEquals($, PREFIX_EXPRESSION) ? peel((PrefixExpression) $)
     : iz.nodeTypeEquals($, PARENTHESIZED_EXPRESSION) ? peel(core($))
         : iz.nodeTypeEquals($, INFIX_EXPRESSION) ? peel((InfixExpression) $)
