@@ -1,6 +1,6 @@
-Many times we find ourselves struggling with some complicated, hard for understanding code - not with the Athenizer!   
-Using the Athenizer would convert some code to much more readable equivalent code.  
-Here are a few examples of complicated original code and much simpler athenized code:  
+Many times we find ourselves struggling with some complicated, hard for debugging code - not with the Athenizer!   
+Using the Athenizer would convert some code to much more debuggable equivalent code.  
+Here are a few examples of complicated original code and much more debuggable athenized code:  
 ***
 _Original code:_
 ```
@@ -50,6 +50,7 @@ if (iz.nodeTypeEquals($, NUMBER_LITERAL)) {
 }
 return $;
 ```
+The original single very complicated code line, using the Athenizer,  was seperated to many lines of code, much more debuggable
 ***
 _Original code:_
 ```
@@ -99,3 +100,4 @@ if (¢ != op.PLUS2) {
 }
 $.setRightOperand(x3);
 ```
+The Athenized code is much easier for analyzing with debugger - the programmer is able to put breakpoints on simple, not composed commands, inspect the intermediate values of complicated computations and debug the code much more comfortably. 
