@@ -20,4 +20,12 @@ In order to use this feature you first have to activate it by one of the followi
 
 Note that the next press will deactivate the athenizer's zoomer.
 
+### Joystick Control
 
+* Make sure that the joystick is activated according to the installation instructions
+
+* Pressing `ctrl+alt+d`
+
+* Tilt the joystick `forward\backward` while pressing the rear button in order to zoom in\out
+
+* Tilt the joystick `left\right` while pressing the rear button in order to set the length of method arguments.
