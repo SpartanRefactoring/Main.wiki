@@ -51,6 +51,16 @@ Now, in order to run the plugin:
 If the run have failed, you may try to right click in the project in the Project Explorer and choose `Gradle`->`Refresh Gradle Project` and also in the main menu `Project`->`Clean...` and choose to clean all projects.
 
 
+# In Order to Use the Joystick
+### For mac
+
+1. Download Enjoyable from [here](https://yukkurigames.com/enjoyable/)
+
+2. Open Enjoyable while the Joystick is plugged in and choose from the menu : Mappings -> Import
+
+3. Import the plugin.enjoyable
+
+4. Press the right error on the main screen
 
 Good Luck 😄 
  
