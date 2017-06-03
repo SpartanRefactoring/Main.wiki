@@ -56,11 +56,13 @@ If the run have failed, you may try to right click in the project in the Project
 
 1. Download Enjoyable from [here](https://yukkurigames.com/enjoyable/)
 
-2. Open Enjoyable while the Joystick is plugged in and choose from the menu : Mappings -> Import
+2. Create a text file on your computer containing [this](https://raw.githubusercontent.com/SpartanRefactoring/Main/mazter/plugin.enjoyable), name it plugin.enjoyable
 
-3. Import the plugin.enjoyable
+3. Open Enjoyable while the Joystick is plugged in and choose from the menu : Mappings -> Import
 
-4. Press the right error on the main screen
+4. Import the plugin.enjoyable
+
+5. Press the right error on the main screen
 
 Good Luck 😄 
  
