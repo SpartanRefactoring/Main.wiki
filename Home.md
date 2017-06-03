@@ -6,7 +6,6 @@ Welcome to the Spartanizer wiki! Here you will find plugin tutorials, theoretica
 * [Installation instructions](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-instructions)
 * [Tutorial](https://github.com/SpartanRefactoring/Spartanizer/wiki/Tutorial)
 * [[Athenizer]]
-* [Spartanizer preferences](https://github.com/SpartanRefactoring/Spartanizer/wiki/New-Preferences-Mechanism-(Beta))
 
 ## Theoretical Background
 * [Spartan programming](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-Programming)
