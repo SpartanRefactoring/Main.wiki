@@ -6,14 +6,14 @@ The Athenizer is part of the Spartan Refactoring plugin, so you need to install 
 ## User Interface
 ### Main Menu
 The main spartanization menu includes Athenizer features as follows:
-* `Spartanizer->Zoom...->current selection`: preforms code bloating on the text currently selected.
-* `Spartanizer->Zoom...->active window`: preforms code bloating on active window.
-* `Spartanizer->Zoom...->entire project`: preforms code bloating on the entire project (could take a few moments).
+* `Spartanizer->Athenizer->current selection`: preforms code bloating on the text currently selected.
+* `Spartanizer->Athenizer->active window`: preforms code bloating on active window.
 
 ### Mouse Wheel Zooming
 The main feature offered by The Athenizer is zooming in/out your code using your mouse wheel.
 
 In order to use this feature you first have to activate it by one of the following ways:
+* `Spartanizer->Zoomer->turn on/off`
 * Pressing `ctrl+alt+d`
 * Pressing `ctrl+8`
 * Pressing the button: ![](https://s22.postimg.org/4nyfy5xvl/Screen_Shot_2017-04-10_at_15.38.11.png) which appears in the upper menu bar.
@@ -29,3 +29,19 @@ Note that the next press will deactivate the athenizer's zoomer.
 * Tilt the joystick `forward\backward` while pressing the rear button in order to zoom in\out
 
 * Tilt the joystick `left\right` while pressing the rear button in order to set the length of method arguments.
+
+### Widget
+
+From the pre-release of 2.10.1, the athenizer comes with a built in widget that can be used to contol it.
+[![2017-06-03_13-22-53.png](https://s12.postimg.org/kb53j62e5/2017-06-03_13-22-53.png)](https://postimg.org/image/n588wm4k9/)
+
+Current operations include:
+* git pull/push/commit
+* zomming in and out of a file
+* cleaning a project
+
+To widget can be activated from:
+* `Spartanizer->Widget->Spartan Widget`
+* pressing `ctrl+alt+w`
+
+The widget prefernces page can be accessed from the eclipse preferences page (found under `window->preferences`), under `java->spartanization tips->widget`. In that page you can configure what each button does and add/remove buttons from the widget. In the furue, more operations will be added to choose from and the widget will allow more customization.
