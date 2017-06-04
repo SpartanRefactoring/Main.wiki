@@ -1,3 +1,4 @@
+## Install Me
 The plugin can be installed in one of two options:
 ### Option 1 - Download and Install from JetBrains Plugins Repository
 
@@ -30,3 +31,20 @@ The plugin can be installed in one of two options:
 - Choose the IntelliJSpartanizer.jar
 - Press Apply and then OK
 - Press OK when prompt to restart
+
+## User Guide
+  Whenever a tip is suggested to your code it will be marked blue:
+
+  ![image](https://cloud.githubusercontent.com/assets/15859817/26761892/775ef77e-4940-11e7-8c11-d47e09b08e3f.png)
+- Enable tips by pressing **Alt + Enter** (for Windows / Linux users) or **Cmd + Enter** (for OSX users)
+  or by clicking the yellow light bulb
+  ### Leonidas Menu
+
+  ![image](https://cloud.githubusercontent.com/assets/15859817/26761938/49a97682-4941-11e7-809d-ad4b6987c3c9.png)
+  
+by selecting the Leonidas menu, you can optimize your use :
+- Disable / Enable Spartanization
+- Spartanize an entire file
+- Playground : try and spartanize your code!
+- Modify enabled tip (turn on / off a tip or some).
+  
