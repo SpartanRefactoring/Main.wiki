@@ -64,5 +64,15 @@ If the run have failed, you may try to right click in the project in the Project
 
 5. Press the right error on the main screen
 
+### For Linux
+
+1. Download and follow the instructions [here](http://qjoypad.sourceforge.net/#screenshots)
+
+2. Configure Qjoypad to support the following shortcuts:
+* `ctrl` - Back Button 
+* Scroll Up\Down - Joystick Back\Forward
+* keys 8 \ 9 - Joystick Right\Left
+
+
 Good Luck 😄 
  
