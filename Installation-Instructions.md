@@ -62,7 +62,7 @@ If the run have failed, you may try to right click in the project in the Project
 
 4. Import the plugin.enjoyable
 
-5. Press the right error on the main screen
+5. Press the right arrow on the main screen
 
 ### For Linux
 
