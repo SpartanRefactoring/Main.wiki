@@ -15,13 +15,13 @@ The plugin can be installed in one of two options:
 - Press OK when prompt to restart
 
 ### Option 2 - Download from GitHub and Install
-- Go to: https://github.com/TechnionYP5777/Leonidas-FTW/releases
-
-  ![1](https://cloud.githubusercontent.com/assets/15859817/21103983/64400a8e-c08d-11e6-96b6-f14785bf132a.PNG)
+- Go to: https://github.com/SpartanRefactoring/Main/releases
+  ![image](https://cloud.githubusercontent.com/assets/15859817/26761852/b83440fc-493f-11e7-954c-d54c4e71aea1.png)
+- look for the `SpartanizeJ L1.0` release.
 - Click On the "IntelliJSpartanizer.jar"
 - Save the file on your disk, remember the location
 - Open Intellij IDEA
-- Go to File -> Settings -> Plugins -> Install il.org.spartan.ispartanizer.plugin from disk
+- Go to File -> Settings -> Plugins -> Install IntelliJSpartanizer from disk
 
   ![image](https://cloud.githubusercontent.com/assets/15859817/21104064/ce276d7a-c08d-11e6-9ce6-32698e89cc71.png)
 
