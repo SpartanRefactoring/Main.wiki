@@ -47,4 +47,7 @@ by selecting the Leonidas menu, you can optimize your use :
 - Spartanize an entire file
 - Playground : try and spartanize your code!
 - Modify enabled tip (turn on / off a tip or some).
+
+## Download as a project member
+[Join us!](https://github.com/SpartanRefactoring/Main/wiki/Join-US!-IntelliJ)
   
