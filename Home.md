@@ -2,6 +2,7 @@ Welcome to the Spartanizer wiki! Here you will find plugin tutorials, theoretica
 ## Getting Started
 * [What is the Spartanizer?](https://github.com/SpartanRefactoring/Spartanizer#spartanizer-huh)
 * [What is the Athenizer?](https://github.com/SpartanRefactoring/Main/wiki/Athenizer-use-cases-examples)
+* [What is the Leonidas engine?](https://github.com/SpartanRefactoring/Main/wiki/Leonidas-IntelliJ)
 ## User Manual
 * [Installation instructions](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-instructions)
 * [Tutorial](https://github.com/SpartanRefactoring/Spartanizer/wiki/Tutorial)
