@@ -1,7 +1,7 @@
 ## The Language definition 
 The Leonidas Language defines a way of representing tippers.
 Each tipper is created by specifying a legal Java 8 compilable Class:
-**`class`** `TipperName` **`extends`** `LeonidasTipperDefinition`
+**`class TipperName extends LeonidasTipperDefinition`**
 In this class resides two methods:
 * `matcher()` - representing a general structure of a code that **should be replaced**.
 * `replacer()`   - representing a general structure of a code that **should be replaced to**.
