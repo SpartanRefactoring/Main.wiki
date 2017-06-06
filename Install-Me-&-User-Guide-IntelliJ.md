@@ -22,7 +22,7 @@ The plugin can be installed in one of two options:
 - Click On the "IntelliJSpartanizer.zip"
 - Save the file on your disk, remember the location
 - Open Intellij IDEA
-- Go to File -> Settings -> Plugins -> Install IntelliJSpartanizer from disk
+- Go to File -> Settings -> Plugins -> Install plugin from disk
 
   ![image](https://cloud.githubusercontent.com/assets/15859817/21104064/ce276d7a-c08d-11e6-9ce6-32698e89cc71.png)
 
@@ -43,10 +43,15 @@ The plugin can be installed in one of two options:
   ![image](https://cloud.githubusercontent.com/assets/15859817/26761938/49a97682-4941-11e7-809d-ad4b6987c3c9.png)
   
 by selecting the Leonidas menu, you can optimize your use :
-- Disable / Enable Spartanization
+- Disable / Enable Spartanization on current file.
 - Spartanize an entire file
 - Playground : try and spartanize your code!
-- Modify enabled tip (turn on / off a tip or some).
+- Toolbox Controller: Modify enabled tip (turn on / off a tip or some).
+
+# Nano patterns
+Some of our code transformations will change your code to methods we created.
+in order for that to compile, a file names SpartanierUtils.java will be added to your project and an import will be added to your current file to make the transformation legal.
+You can see the implementation of these methods inside the .java file added to your project but this is a "read only" file.
 
 ## Download as a project member
 [Join us!](https://github.com/SpartanRefactoring/Main/wiki/Join-US!-IntelliJ)
