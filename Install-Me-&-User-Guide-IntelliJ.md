@@ -48,7 +48,7 @@ by selecting the Leonidas menu, you can optimize your use :
 - Playground : try and spartanize your code!
 - Toolbox Controller: Modify enabled tip (turn on / off a tip or some).
 
-# Nano patterns
+### Nano patterns
 Some of our code transformations will change your code to methods we created.
 in order for that to compile, a file names SpartanierUtils.java will be added to your project and an import will be added to your current file to make the transformation legal.
 You can see the implementation of these methods inside the .java file added to your project but this is a "read only" file.
