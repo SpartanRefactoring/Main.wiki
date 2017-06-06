@@ -50,7 +50,7 @@ by selecting the Leonidas menu, you can optimize your use :
 
 ### Nano patterns
 Some of our code transformations will change your code to methods we created.
-in order for that to compile, a file names SpartanierUtils.java will be added to your project and an import will be added to your current file to make the transformation legal.
+in order for that to compile, a file named SpartanierUtils.java will be added to your project and an import will be added to your current file to make the transformation legal.
 You can see the implementation of these methods inside the .java file added to your project but this is a "read only" file.
 
 ## Download as a project member
