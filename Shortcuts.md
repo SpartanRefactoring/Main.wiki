@@ -3,5 +3,11 @@
 
 | Shortcut  | Action |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| `Ctrl + 4 `  | Spartanization tips On\Off  |
+| `Ctrl + Alt + D `  | Zoomer On\Off  |
+| `Ctrl + Alt + W `  | Launch Spartan Widget  |
+| `Ctrl + Alt + C `  | Modify Centification   |
+| `Ctrl + Alt + L `  | Modify Lambada Expressions   |
+
+
+
