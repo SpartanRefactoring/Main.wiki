@@ -7,7 +7,9 @@ Welcome to the Spartanizer wiki! Here you will find plugin tutorials, theoretica
 * [Installation instructions](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-instructions)
 * [Tutorial](https://github.com/SpartanRefactoring/Spartanizer/wiki/Tutorial)
 * [[Athenizer]]
+* [Keyboard Shortcuts](https://github.com/SpartanRefactoring/Main/wiki/Shortcuts)
 * [Leonidas](https://github.com/SpartanRefactoring/Main/wiki/Install-Me-&-User-Guide-IntelliJ)
+
 
 ## Theoretical Background
 * [Spartan programming](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-Programming)
