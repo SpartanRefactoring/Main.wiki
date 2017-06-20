@@ -1,3 +1,5 @@
+## IntelliJ Compatibility Versions
+   The plugin can be installed on any IntelliJ (Community & Ultimate Editions) version not early than **IntelliJ 2014.1**
 ## Install Me
 The plugin can be installed in one of two options:
 ### Option 1 - Download and Install from JetBrains Plugins Repository
