@@ -46,6 +46,10 @@ The plugin can be installed in one of two options:
   
 by selecting the Leonidas menu, you can optimize your use :
 - Disable / Enable Spartanization on current file.
+- Disable / Enable Nano patterns
+- Add the SpartanizerUtils file.
+- Spartanize entire project.
+- Analyze file to see all available tips!
 - Spartanize an entire file
 - Playground : try and spartanize your code!
 - Toolbox Controller: Modify enabled tip (turn on / off a tip or some).
