@@ -54,6 +54,8 @@ From the pre-release of 2.10.1, the athenizer comes with a built in widget that 
 
 Current operations include:
 * git pull/push/commit
+Notice: git commit won't take care of new files automatically
+If a git commit failed- it is better to check for conflicts in the terminal
 * zomming in and out of a file
 * cleaning a project
 
