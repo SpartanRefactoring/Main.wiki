@@ -58,6 +58,7 @@ Current operations include:
 * cleaning a project
 
 Notice: git commit won't take care of new files automatically
+
 If a git commit failed- it is better to check for conflicts in the terminal
 
 To widget can be activated from:
