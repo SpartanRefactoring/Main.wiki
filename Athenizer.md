@@ -54,14 +54,14 @@ From the pre-release of 2.10.1, the athenizer comes with a built in widget that 
 
 Current operations include:
 * git pull/push/commit
-Notice: git commit won't take care of new files automatically
-If a git commit failed- it is better to check for conflicts in the terminal
 * zomming in and out of a file
 * cleaning a project
+
+Notice: git commit won't take care of new files automatically
+If a git commit failed- it is better to check for conflicts in the terminal
 
 To widget can be activated from:
 * `Spartanizer->Widget->Spartan Widget`
 * pressing `ctrl+alt+w`
 
 The widget prefernces page can be accessed from the eclipse preferences page (found under `window->preferences`), under `java->spartanization tips->widget`. In that page you can configure what each button does and add/remove buttons from the widget. In the future, more operations will be added to choose from and the widget will allow more customization. 
-
