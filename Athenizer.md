@@ -6,7 +6,7 @@ The Athenizer is part of the Spartan Refactoring plugin, so you need to install 
 ## User Interface
 ### Main Menu
 The main spartanization menu includes Athenizer features as follows:
-* `Spartanizer->Athenizer->current selection`: preforms code bloating on the text currently selected.
+* `Spartanizer->Athenizer->current selection`: preforms 1 code bloating on the text currently selected.
 * `Spartanizer->Athenizer->active window`: preforms code bloating on active window.
 
 ### Mouse Wheel Zooming
