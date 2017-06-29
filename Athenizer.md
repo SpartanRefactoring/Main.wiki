@@ -4,6 +4,7 @@ The Athenizer is a project within the Spartan Refactoring project, which adds th
 The Athenizer is part of the Spartan Refactoring plugin, so you need to install the Spartan Refactoring plugin according to the instructions detailed in [Spartan Refactoring Installation Instructions](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-Instructions), and then you'll be able to use all Athenizer features.
 
 ## User Interface
+Throughout this tutorial you are recommended to try the features in order to feel it yourself. You can use the code provided [here](https://github.com/SpartanRefactoring/Main/wiki/Experience-the-Athenizer-and-Spartanizer). 
 ### Main Menu
 The main spartanization menu includes Athenizer features as follows:
 * `Spartanizer->Athenizer->current selection`: preforms 1 code bloating on the text currently selected.
