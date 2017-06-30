@@ -3,12 +3,12 @@
 After installing the Spartan Refactoring plugin, you should be able to see a marker on the following code:
 
 ```Java
-public class X {
-	boolean isX(String mayBeX) {
-		return mayBeX.equals("x");
+public class C {
+	boolean are13(int a, int b) {
+		String i = new Integer(a + b).toString();
+		return i.equals("13");
 	}
 }
-
 ```
 
 Like so:
@@ -19,9 +19,9 @@ If you cannot see the marker, try enabling the Spartanizer on the current projec
 
 [Applying the tip]() [TODO: insert link to appropriate wiki] should result in:
 ```Java
-public class X {
-	boolean isX(String mayBeX) {
-		return "x".equals(mayBeX);
+public class C {
+	boolean are13(int a, int b) {
+		return "13".equals(Integer.valueOf(a + b) + "");
 	}
 }
 ```
