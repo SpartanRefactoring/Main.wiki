@@ -15,7 +15,7 @@ Like so:
 
 [TODO: insert picture with the code above and marker]
 
-If you cannot see the marker, try enabling the Spartanizer on the current project by clicking `ctrl+4` or enabling all tippers by right clicking project then `Refactor --> Spartanization preferences -> Select all --> OK`.
+If you cannot see the marker, try enabling the Spartanizer on the current project by clicking `ctrl+4` or enabling all tippers by right clicking project then `Refactor -> Spartanization preferences -> Select all -> OK`.
 
 [Applying the tip]() [TODO: insert link to appropriate wiki] should result in:
 ```Java
