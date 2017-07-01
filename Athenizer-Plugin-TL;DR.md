@@ -12,8 +12,8 @@ On a more specific level, this page may also be helpful to whoever is part of th
 * [Known Bugs](https://github.com/SpartanRefactoring/Main/wiki/Known-Bugs)
 
 ## Information
-* [Athenizer Use-Case Examples] (https://github.com/SpartanRefactoring/Main/wiki/Athenizer-use-cases-examples)
 * [A short video describing the Athenizer](https://bit.ly/athenizer)
+* [Athenizer Use-Case Examples](https://github.com/SpartanRefactoring/Main/wiki/Athenizer-use-cases-examples)
 
 #### Methodology
 * [QA Policy](https://github.com/SpartanRefactoring/Main/wiki/Quality-Assurance-and-Project-Standard)
