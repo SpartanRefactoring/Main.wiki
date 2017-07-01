@@ -50,9 +50,9 @@ In the Branch Selection window choose the HEAD (currently the HEAD is mazter)
 
 When selecting a wizard choose: Import existing Eclipse projects
 
-In Import Projects window: uncheck the fluent.ly project (the first one), and remain the rest of the projects checked- you should have 9 checked projects. Then press Finish and the Gradle build will start- this stage might take around 20-30 minutes.
+In Import Projects window: uncheck the fluent.ly project (the first one), and keep the rest of the projects checked - you should have 9 checked projects. Then press Finish and the Gradle build will start - this stage might take around 20-30 minutes.
 
-If the build have failed, you may try to right click in the project in the Project Explorer and choose `Gradle`->`Refresh Gradle Project` and also in the main menu `Project`->`Clean...` and choose to clean all projects.
+If the build has failed, you may try to right click in the project in the Project Explorer and choose `Gradle`->`Refresh Gradle Project` and also in the main menu `Project`->`Clean...` and choose to clean all projects.
 
 When the Gradle build is done, you'll see some errors. In order for them to disappear close the il.org.spartan.intellij-spartanizer and il.org.spartan.intellij-spartanizer.test projects.
 
