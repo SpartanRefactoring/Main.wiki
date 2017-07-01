@@ -1,19 +1,19 @@
 # Install Me:
 We'll introduce you to 2 ways of downloading The Spartanizer plugin.
 ## First things first:
-This is the easiest and most recommended way to download the plugin.
-- Installation button (drag to your eclipse workspace)
-<a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2617709" class="drag" title="Drag to your running Eclipse workspace to install Spartan Refactoring"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install Spartan Refactoring" /></a>
-- Just Drag&Drop to your eclipse IDE and follow the instructions that will pop
-- For more info, see the plugin's [page](https://www.google.co.il/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwj7p7iPwL7PAhUrI8AKHW87AVsQFggaMAA&url=https%3A%2F%2Fmarketplace.eclipse.org%2Fcontent%2Fspartan-refactoring-0&usg=AFQjCNFaOBCLW8-CKYYnfLFCjakdWM1qjA&sig2=Z1zbbkq96-iECkhmMf5Qcw&bvm=bv.134495766,d.ZGg) on eclipse marketplace
-<!---## Installing from a jar file--->
-[comment]: <>(1. Download the jar file from the latest [Release].)
-[comment]: <>(2. Close Eclipse.)
-[comment]: <>(3. Put the jar file in eclipse/dropin folder.)
-[comment]: <>(4. Start Eclipse.) 
-
+[comment]: <>(This is the easiest and most recommended way to download the plugin.)
+[comment]: <>( - Installation button (drag to your eclipse workspace\) <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2617709" class="drag" title="Drag to your running Eclipse workspace to install Spartan Refactoring"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install Spartan Refactoring" /></a>)
+[comment]: <>(- Just Drag&Drop to your eclipse IDE and follow the instructions that will pop)
+[comment]: <>(- For more info, see the plugin's [page](https://www.google.co.il/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwj7p7iPwL7PAhUrI8AKHW87AVsQFggaMAA&url=https%3A%2F%2Fmarketplace.eclipse.org%2Fcontent%2Fspartan-refactoring-0&usg=AFQjCNFaOBCLW8-CKYYnfLFCjakdWM1qjA&sig2=Z1zbbkq96-iECkhmMf5Qcw&bvm=bv.134495766,d.ZGg\) on eclipse marketplace\))
+Installing from a jar file- This is the easiest and most recommended way to download the plugin.
+1. Download the jar file from the latest [Release](https://github.com/SpartanRefactoring/Main/releases/tag/2.13.0).
+2. Close Eclipse.
+3. Put the jar file in eclipse/dropins folder.
+4. Start Eclipse.
+* In order to find the dropins folder in macOS- right click on Eclipse logo and choose `show package contents`. Then go to `Contents`->`Eclipse`->`dropins`
+* Note that installing the plugin might slow down your IDE
 ## Compiling from source
-#### Using Git in command line and Gradle
+#### Using Git and Gradle
 By assuming that the current directory is at relative path "?", Clone the repository by:
 
 ```
