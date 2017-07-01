@@ -55,6 +55,7 @@ In Import Projects window: uncheck the fluent.ly project (the first one), and ke
 If the build has failed, you may try to right click in the project in the Project Explorer and choose `Gradle`->`Refresh Gradle Project` and also in the main menu `Project`->`Clean...` and choose to clean all projects.
 
 When the Gradle build is done, you'll see some errors. In order for them to disappear close the il.org.spartan.intellij-spartanizer and il.org.spartan.intellij-spartanizer.test projects.
+Keep in mind that some warnings might still show up, but those warnings, as you will see, are not from our project (spartanizer-plugin) therefore, you can ignore them. 
 
 If some changes were made to files as a result of the gradle build, replace them with the HEAD version. You can see changes made to files by going to: Window->Show View->Other...->Git->Git Staging and there you can right click on a file and choose to replace with HEAD revision.
 
