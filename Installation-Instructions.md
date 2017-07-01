@@ -17,6 +17,7 @@ Installing from a jar file- This is the easiest and most recommended way to down
 ## Compiling from source
 #### Using Git and Gradle
 Before we clone and import the project, we'd like to set the environment for plugin development:
+* It is assumed you have git installed on your machine
 * In Eclipse, go to `Help`->`Install new software` and under `Work with:` choose `The Eclipse Project Updates`
 
   Then install everything in the categories:
@@ -25,6 +26,33 @@ Before we clone and import the project, we'd like to set the environment for plu
   - Eclipse Java Development Tools
   - Eclipse Plugin Development Tools
   This part might take a few minutes
+---reminder to add how to check current version.
+
+* You are required to have the updated version of the Eclipse gradle plugin. To download go to: `Help` -> `Install new software` -> `add` -> Name=Gradle, Location=http://download.eclipse.org/buildship/updates/e46/releases/2.x then choose "Buildship: eclipse plugins for Gradle" and Finish.
+
+Under `Help`->`Installation Details` make sure you have:
+* Eclipse Platform SDK and Eclipse SDK- version 4.6.2 or higher
+* Buildship: Eclipse Plug-ins for Gradle- version 2.0.2 or higher
+
+If not, choose `Update...`
+
+
+Now we can finally import the project to Eclipse!
+
+Go to `File`->`Import...` and choose `Git`->`Projects from Git` then choose `clone URI`.
+
+As the URI insert: https://github.com/SpartanRefactoring/Main.git
+
+In the Branch Selection window choose the HEAD (currently the HEAD is mazter)
+
+When selecting a wizard choose: Import existing Eclipse projects
+
+
+
+
+
+
+
 By assuming that the current directory is at relative path "?", Clone the repository by:
 
 ```
@@ -33,7 +61,7 @@ git clone https://github.com/SpartanRefactoring/Spartanizer.git
 After cloning the repository, you have to build the gradle project:
 1. You may be required to download the updated version of the Eclipse gradle plugin:
 Help -> Install new software -> add -> Name=Gradle, Location=http://download.eclipse.org/buildship/updates/e46/releases/2.x 
-then:
+then you can check under Help -> Installation details that you
 Help -> Installation details -> left click "Buildship: eclipse plugins for Gradle" -> Update
 
 2. In Eclipse, go to “File->Import->Existing Gradle Project” and choose the project's directory.
