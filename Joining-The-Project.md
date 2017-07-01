@@ -9,4 +9,5 @@ However anyone can contribute the project even without permissions:
 Guidlines to fork a project can be found [here](https://help.github.com/articles/fork-a-repo/).
 
 For installation and "building the project" instructions, go to the second section of our [Install Me](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-instructions) Wiki
+
 The project is rather large, and therefore, in order to make it more maintainable, we must adhere to some [Coding Standards](https://github.com/SpartanRefactoring/Spartanizer/wiki/Coding-Standards).
