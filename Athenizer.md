@@ -10,6 +10,11 @@ The main spartanization menu includes Athenizer features as follows:
 * `Spartanizer->Athenize..->current selection`: preforms 1 code bloating on the text currently selected.
 * `Spartanizer->Athenize..->active window`: preforms code bloating on active window.
 
+## Spartanize / Athenize the whole selection:
+* In order to spartanize, press: [![2.png](https://s5.postimg.org/lg7fd5fxz/image.png)](https://postimg.org/image/f2ic9wb1v/)
+* In order to athenize, press: [![3.png](https://s5.postimg.org/pvufw5hpz/image.png)](https://postimg.org/image/v79cgv3sj/)
+
+## Other Features
 ### Mouse Wheel Zooming
 The main feature offered by The Athenizer is zooming in/out your code using your mouse wheel:
 
@@ -20,7 +25,7 @@ In order to use this feature you first have to activate it by one of the followi
 * `Spartanizer->Athenize..->Toggle Athenizer`
 * Pressing `ctrl+alt+d`
 * Pressing `ctrl+8`
-* Pressing the button: ![](https://s22.postimg.org/4nyfy5xvl/Screen_Shot_2017-04-10_at_15.38.11.png) which appears in the upper menu bar.
+* Pressing the button: * Pressing the button: [![4.png](https://s5.postimg.org/ut3f3iubb/image.png)](https://postimg.org/image/8h5ma4v77/) which appears in the upper menu bar. which appears in the upper menu bar.
 
 Note that the next press will deactivate the athenizer's zoomer.
 
@@ -34,7 +39,7 @@ In order to use this feature you first have to activate it by one of the followi
 * `Spartanizer->Athenize..->Toggle Athenizer`
 * Pressing `ctrl+alt+d`
 * Pressing `ctrl+8`
-* Pressing the button: ![](https://s22.postimg.org/4nyfy5xvl/Screen_Shot_2017-04-10_at_15.38.11.png) which appears in the upper menu bar.
+* Pressing the button: [![4.png](https://s5.postimg.org/ut3f3iubb/image.png)](https://postimg.org/image/8h5ma4v77/) which appears in the upper menu bar.
 
 Note that the next press will deactivate the athenizer's zoomer.
 
@@ -44,14 +49,20 @@ Note that the next press will deactivate the athenizer's zoomer.
 
 * Pressing `ctrl+alt+d` / `Spartanizer->Athenize..->Toggle Athenizer`
 
+* Pressing the button: [![4.png](https://s5.postimg.org/ut3f3iubb/image.png)](https://postimg.org/image/8h5ma4v77/) which appears in the upper menu bar.
+
 * Tilt the joystick `forward\backward` while pressing the rear button in order to zoom in\out
 
 * Tilt the joystick `left\right` while pressing the rear button in order to set the length of method arguments.
 
-### Widget
+## The Widget
 
 From the pre-release of 2.10.1, the athenizer comes with a built in widget that can be used to contol it.
 [![2017-06-03_13-22-53.png](https://s12.postimg.org/kb53j62e5/2017-06-03_13-22-53.png)](https://postimg.org/image/n588wm4k9/)
+
+In order to activate the Widget, press the following button:
+[![1.png](https://s5.postimg.org/hik5nqt4n/image.png)](https://postimg.org/image/w1rap5m9f/)
+
 
 Current operations include:
 * git pull/push/commit
