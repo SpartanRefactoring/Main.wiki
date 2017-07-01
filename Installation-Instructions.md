@@ -49,6 +49,10 @@ In the Branch Selection window choose the HEAD (currently the HEAD is mazter)
 
 When selecting a wizard choose: Import existing Eclipse projects
 
+In Import Projects window: uncheck the fluent.ly project (the first one), and remain the rest of the projects checked- you should have 9 checked projects. Then press Finish and the Gradle build will start- this stage might take ...
+
+
+
 
 
 
