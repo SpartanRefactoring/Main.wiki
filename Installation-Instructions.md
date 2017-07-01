@@ -32,8 +32,10 @@ Before we clone and import the project, we'd like to set the environment for plu
 Under `Help`->`Installation Details` make sure you have:
 * Eclipse Platform SDK and Eclipse SDK- version 4.6.2 or higher
 * Buildship: Eclipse Plug-ins for Gradle- version 2.0.2 or higher
+* Eclipse Java Development Tools- version 3.12.3 or higher
+* Eclipse PDE Plug-in Developer Resources- version 3.12.3 or higher
 
-If not, choose `Update...`
+If not, choose `Update...` or look for them again in the New software section in case they don't appear here
 
 
 Now we can finally import the project to Eclipse!
