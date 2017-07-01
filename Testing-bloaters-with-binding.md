@@ -6,7 +6,7 @@ Writing tests which can use binding information uses enhanced mechanism of the t
 3. Write a class that extends _MetaFixture_, which contains a compiling code that the tests would work on. 
 4. Use _\_\[\[SuppressWarningsSpartan\]\]\__ so that the class from _(3)_ won't be spartanized. 
 5. In order to test with binding use the method _bloatingOf(MetaFixture)_ with an instance of the class from _(3)_ as argument, and use _givesWithbinding(String,String)_ on the result, such that the first argument is of the method to be tested (including declaration) and the second argument is the name of the method. This way, the tested bloater will be used on the original code while using binding information, and the results will be compared with the given expected results. 
-* In order to write tests which check that the code is not changed (when is the wanted behaviour) need to use other class since _BloaterTest<T>_ still doesn't support this. In order to test this way, need to import _OperandBloating_ and use _bloatingOf_ method of this class the same way as for _BloaterTest<T>_ and then use _staysWithBinding()_ on the result object.  
+* In order to write tests which check that the code is not changed (when is the wanted behaviour) need to use other class since _BloaterTest<T>_ still doesn't support this. In order to test this way, need to import _OperandBloating_ and use _bloatingOf_ method of this class the same way as for _BloaterTest<T>_ and then use _staysWithBinding(String)_ (which receives the name of the method to check) on the result object.  
 
 Usage example: (Taken from test class _Issue1001_. The full test class can be found there) 
 ```
