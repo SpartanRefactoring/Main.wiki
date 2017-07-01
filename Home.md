@@ -10,7 +10,7 @@ For the IntelliJ Leonidas Plugin please press [here](https://github.com/SpartanR
 * [[Athenizer]]
 * [Keyboard Shortcuts](https://github.com/SpartanRefactoring/Main/wiki/Shortcuts)
 * [Spartanizer Tutorial](https://github.com/SpartanRefactoring/Spartanizer/wiki/Tutorial)
-* [Leonidas](https://github.com/SpartanRefactoring/Main/wiki/Install-Me-&-User-Guide-IntelliJ)
+* [Leonidas](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Leonidas-Home)
 
 
 ## Theoretical Background
