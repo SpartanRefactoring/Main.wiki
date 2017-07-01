@@ -68,3 +68,13 @@ Let us have a look at the different parts of what makes a leonidas tipper, a leo
 As was displayed in the example tipper, we can use generalized blocks to represent arbitary pieces of code. That is, if want to represent any type of statement in the tipper, we can simply write `statmenet(0)`, instead of thinking of all the possible statements. If we want to represent some type of boolean expression, we can use the `booleanExpression(1)` basic block.
 
 To be able to reference the same basic block in the matcher and the replacer, and put constraints on them, each block has an ID attached to it. Basic blocks that are defined by functions (i.e. `statement(0)`, `booleanExpression(1)`, `expression(2)`, etc...) have their ID as the first parameter, basic blocks that are defined as identifiers have their id appended at the end of the name: `identifier3`, `method4`, etc...
+
+## Logical Constraints
+
+While the `matcher` and `replacer` methods specify the structure of the code, the logical constraints specify what attributes that code must have to be spartanized. For example, if we have a tipper that contains some identifier using the identifier basic block `identifier1` for example and we want to make sure the identifier starts with the word `temp`, we write the following line in the `constraints` method:
+
+```java
+element(1).asIdentifier.startsWith("temp");
+```
+
+This makes sure only code blocks that contain an identifier starting with "temp" will be spartanized using this tipper.
