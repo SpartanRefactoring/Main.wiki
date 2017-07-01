@@ -1,5 +1,6 @@
-## IntelliJ Compatibility Versions
-   The plugin can be installed on any IntelliJ (Community & Ultimate Editions) version not early than **IntelliJ 2014.1**
+## Requierments:
+* The plugin can be installed on any IntelliJ Community version not early than **IntelliJ 2014.1**
+* Make sure you have jdk8 installed on your machine and find out it's location
 ## Install Me
 The plugin can be installed in one of two options:
 ### Option 1 - Download and Install from JetBrains Plugins Repository
@@ -34,30 +35,6 @@ The plugin can be installed in one of two options:
 - Press Apply and then OK
 - Press OK when prompt to restart
 
-## User Guide
-  Whenever a tip is suggested to your code it will be marked blue:
-
-  ![image](https://cloud.githubusercontent.com/assets/15859817/26761892/775ef77e-4940-11e7-8c11-d47e09b08e3f.png)
-- Enable tips by pressing **Alt + Enter** (for Windows / Linux users) or **Cmd + Enter** (for OSX users)
-  or by clicking the yellow light bulb
-  ### Leonidas Menu
-
-  ![image](https://cloud.githubusercontent.com/assets/15859817/26761938/49a97682-4941-11e7-809d-ad4b6987c3c9.png)
-  
-by selecting the Leonidas menu, you can optimize your use :
-- Disable / Enable Spartanization on current file.
-- Disable / Enable Nano patterns
-- Add the SpartanizerUtils file.
-- Spartanize entire project.
-- Analyze file to see all available tips!
-- Spartanize an entire file
-- Playground : try and spartanize your code!
-- Toolbox Controller: Modify enabled tip (turn on / off a tip or some).
-
-### Nano patterns
-Some of our code transformations will change your code to methods we created.
-in order for that to compile, a file named SpartanierUtils.java will be added to your project and an import will be added to your current file to make the transformation legal.
-You can see the implementation of these methods inside the .java file added to your project but this is a "read only" file.
 
 ## Download as a project member
 [Join us!](https://github.com/SpartanRefactoring/Main/wiki/Join-US!-IntelliJ)
