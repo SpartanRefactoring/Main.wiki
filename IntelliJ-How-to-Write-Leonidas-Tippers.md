@@ -69,6 +69,10 @@ As was displayed in the example tipper, we can use generalized blocks to represe
 
 To be able to reference the same basic block in the matcher and the replacer, and put constraints on them, each block has an ID attached to it. Basic blocks that are defined by functions (i.e. `statement(0)`, `booleanExpression(1)`, `expression(2)`, etc...) have their ID as the first parameter, basic blocks that are defined as identifiers have their id appended at the end of the name: `identifier3`, `method4`, etc...
 
+Currently the Leonidas language supports the following basic blocks:
+
+* 
+
 ## Logical Constraints
 
 While the `matcher` and `replacer` methods specify the structure of the code, the logical constraints specify what attributes that code must have to be spartanized. For example, if we have a tipper that contains some identifier using the identifier basic block `identifier1` for example and we want to make sure the identifier starts with the word `temp`, we write the following line in the `constraints` method:
