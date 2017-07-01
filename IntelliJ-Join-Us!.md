@@ -12,17 +12,6 @@ git clone https://github.com/TechnionYP5777/Leonidas-FTW.git
 
 Now you should follow the steps described below.
 
-## Importing
-- After cloning the project, launch intellij and open the project by clicking _**import project**_ and choosing the  project folder.
-
-- Choose **_Import project from external model_** and mark **_Gradle_**:
-
-  ![image](https://cloud.githubusercontent.com/assets/22842727/24839782/7af21f22-1d69-11e7-9c67-efe8f8420121.png)
-
-- Go on and press finish (no need to change other settings).
-
-Now the Gradle will start importing jars needed for the project, it might take a while so don't be alarmed if it's not ready right away.
-
 ## Preparing Your Environment
 
 - Download IntellliJ community edition 2017.1
@@ -77,6 +66,17 @@ http://www.oracle.com/technetwork/java/javase/downloads/index.html
   ![image](https://cloud.githubusercontent.com/assets/22842727/24839701/2e4a0f3c-1d68-11e7-9b3c-a30da4f5118f.png)
 
 All done! You should be able to run the project! When running an intellij plugin project, the result is the spawning of another intellij, containing the plugin!
+
+## Importing
+- After cloning the project, launch intellij and open the project by clicking _**import project**_ and choosing the  project folder.
+
+- Choose **_Import project from external model_** and mark **_Gradle_**:
+
+  ![image](https://cloud.githubusercontent.com/assets/22842727/24839782/7af21f22-1d69-11e7-9c67-efe8f8420121.png)
+
+- Go on and press finish (no need to change other settings).
+
+Now the Gradle will start importing jars needed for the project, it might take a while so don't be alarmed if it's not ready right away.
 
 ## Compiling and Running
 
