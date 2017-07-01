@@ -16,6 +16,15 @@ Installing from a jar file- This is the easiest and most recommended way to down
 * Note that installing the plugin might slow down your IDE
 ## Compiling from source
 #### Using Git and Gradle
+Before we clone and import the project, we'd like to set the environment for plugin development:
+* In Eclipse, go to `Help`->`Install new software` and under `Work with:` choose `The Eclipse Project Updates`
+
+  Then install everything in the categories:
+  - Eclipse Platform
+  - Eclipse Platform SDK
+  - Eclipse Java Development Tools
+  - Eclipse Plugin Development Tools
+  This part might take a few minutes
 By assuming that the current directory is at relative path "?", Clone the repository by:
 
 ```
