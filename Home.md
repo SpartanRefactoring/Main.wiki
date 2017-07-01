@@ -1,4 +1,6 @@
 Welcome to the Spartanizer wiki! Here you will find plugin tutorials, theoretical discussions and developers notes.
+### Athenizer Plugin
+For any summed up details for the "client-game" regarding the Athenizer Plugin please press [here](https://github.com/SpartanRefactoring/Main/wiki/Athenizer-Plugin-Home)
 ### IntelliJ Leonidas
 For the IntelliJ Leonidas Plugin please press [here](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Leonidas-Home)
 ## Getting Started
@@ -38,7 +40,7 @@ For the IntelliJ Leonidas Plugin please press [here](https://github.com/SpartanR
 * [Issues policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Issues-etc.)
 * [QA policy](https://github.com/SpartanRefactoring/Spartanizer/wiki/Quality-Assurance-and-Project-Standard)
 * [Auxiliary libraries](https://github.com/SpartanRefactoring/Spartanizer/wiki/The-auxiliary-layer-to-use-AST-library)
-* [Known Bugs Policy] (https://github.com/SpartanRefactoring/Main/wiki/Known-Bugs)
+* [Known Bugs Policy](https://github.com/SpartanRefactoring/Main/wiki/Known-Bugs)
 #### Tools
 * [Eclipse' AST library](https://github.com/SpartanRefactoring/Spartanizer/wiki/AST-Library)
 * [Eclipse tips and tricks](https://github.com/SpartanRefactoring/Spartanizer/wiki/Some-Eclipse-Tips-&-Tricks)
