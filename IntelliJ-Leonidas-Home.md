@@ -13,7 +13,7 @@ Here you will find plugin tutorials, theoretical discussions and developers note
 
 ## Information
 * [What is Leonidas language?](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Leonidas)
-* [What are Nano - Patterns?](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Nano-patterns)
+* [What are Nano - Patterns?](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Nano-Patterns)
 
 
 #### Methodology
