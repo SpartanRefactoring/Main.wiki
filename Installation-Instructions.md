@@ -16,7 +16,7 @@ This is the recomended way to download the plugin.
 * Note that installing the plugin might slow down your IDE
 ## Compiling from source
 #### Using Git and Gradle
-This installation method is for new developers.
+This installation method is for new developers in our project.
 
 Before we clone and import the project, we'd like to set the required environment for plugin development:
 * It is assumed you have git installed on your machine
@@ -63,8 +63,6 @@ Now, in order to **run the plugin**:
 In the package explorer, go to `SpartanizerPlugin`->`plugin`->`Launch-Configurations`, right click `Eclipse Application.launch` and choose `Run As`->`Eclipse Application`.
 
 A new eclipse window will be opened and this is where you can debug the current version of the plugin.
-
-
 
 In order to **export the plugin to a JAR file**: Go to *File -> Export...*. Under the *Plug-in Development category*, choose
    the *Deployable plug-ins and fragments*, and continue until the plug-in has
