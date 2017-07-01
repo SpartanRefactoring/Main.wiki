@@ -1,7 +1,7 @@
 Welcome to the IntelliJ - Leonidas wiki!
 Here you will find plugin tutorials, theoretical discussions and developers notes.
 ## User Manual
-* [Installation instructions](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Install-Me)
+* [Installation instructions](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Install-Me)
 * [User Guide](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/User-Guide)
 
 ## Developer Guide
