@@ -14,7 +14,7 @@ Installing from a jar file- This is the recomended way to download the plugin.
 2. Close Eclipse.
 3. Put the jar file in eclipse/dropins folder.
 4. Start Eclipse.
-* In order to find the dropins folder in macOS- right click on Eclipse logo and choose `show package contents`. Then go to `Contents`->`Eclipse`->`dropins`
+* In order to find the dropins folder in macOS- right click on Eclipse logo (in Finder, Applications folder) and choose `show package contents`. Then go to `Contents`->`Eclipse`->`dropins`
 * Note that installing the plugin might slow down your IDE
 ## Compiling from source
 #### Using Git and Gradle
