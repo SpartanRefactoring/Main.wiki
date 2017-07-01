@@ -1,7 +1,7 @@
 # Install Me:
 We'll introduce you to 2 ways of downloading The Spartanizer plugin.
 
-First, check whether you have an older version of the plugin installed on your Eclipse: go to the main menu and choose `Help`->`Installation Details`, search for the Spartan Refactoring plugin and uninstall it. Then restart Eclipse.
+First, check whether you have an older version of the plugin installed on your Eclipse: go to the main menu and choose `Help`->`Installation Details`, search for the Spartan Refactoring plugin, if it appears there, uninstall it. Then restart Eclipse.
 
 [comment]: <>(Installing from the Eclipse MarketPlace)
 [comment]: <>(This is the recommended way to install the plugin.)
