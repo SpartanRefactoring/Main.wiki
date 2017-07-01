@@ -37,5 +37,5 @@ The plugin can be installed in one of two options:
 
 
 ## Download as a project member
-[Join us!](https://github.com/SpartanRefactoring/Main/wiki/Join-US!-IntelliJ)
+[Join us!](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Join-Us!)
   
