@@ -30,7 +30,6 @@ For the IntelliJ Leonidas Plugin please press [here](https://github.com/SpartanR
 ## Developer Guide
 #### How to start?
 * [Joining develop team!](https://github.com/SpartanRefactoring/Spartanizer/wiki/Joining-The-Project)
-* [Import project to Eclipse](https://github.com/SpartanRefactoring/Spartanizer/wiki/Sterile--Import-into-Eclipse)
 #### Methodology
 * [Work with GIT](https://github.com/SpartanRefactoring/Spartanizer/wiki/Spartan-Git-How-To)
 * [Coding standards](https://github.com/SpartanRefactoring/Spartanizer/wiki/Coding-Standards)
