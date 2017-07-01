@@ -87,3 +87,5 @@ if (¢ != op.PLUS2) {
 $.setRightOperand(x3);
 ```
 The Athenized code is much easier for analyzing with debugger - the programmer is able to put breakpoints on simple, not composed commands, inspect the intermediate values of complicated computations and debug the code much more comfortably. 
+Now, it's time to try using the Athenizer/Spartanizer plugin on your own.
+The first step should be installing the plugin - help can be found [here](https://github.com/SpartanRefactoring/Main/wiki/Installation-instructions)
