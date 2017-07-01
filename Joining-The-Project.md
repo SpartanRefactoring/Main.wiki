@@ -8,5 +8,5 @@ However anyone can contribute the project even without permissions:
 * Any user can fork the repository and contribute the project by new great code, working on existing issues or any idea for improving the plugin. To push code without permissions, need to initiate a pull request (guidelines can be found [here](https://help.github.com/articles/creating-a-pull-request/)), which will be reviewed by users which have push permissions.  
 Guidlines to fork a project can be found [here](https://help.github.com/articles/fork-a-repo/).
 
-For installation and "building the project" instructions, go to our [Install Me](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-instructions) Wiki
+For installation and "building the project" instructions, go to the second section of our [Install Me](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-instructions) Wiki
 The project is rather large, and therefore, in order to make it more maintainable, we must adhere to some [Coding Standards](https://github.com/SpartanRefactoring/Spartanizer/wiki/Coding-Standards).
