@@ -1,4 +1,6 @@
 Welcome to the Spartanizer wiki! Here you will find plugin tutorials, theoretical discussions and developers notes.
+### IntelliJ Leonidas
+For the IntelliJ Leonidas Plugin please press [here](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Leonidas-Home)
 ## Getting Started
 * [What is the Spartanizer?](https://github.com/SpartanRefactoring/Spartanizer#spartanizer-huh)
 * [What is the Athenizer?](https://github.com/SpartanRefactoring/Main/wiki/Athenizer-use-cases-examples)
