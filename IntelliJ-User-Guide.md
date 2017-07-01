@@ -10,7 +10,7 @@
   
 by selecting the Leonidas menu, you can optimize your use :
 - **Disable / Enable Spartanization on current file**
-- **Disable / Enable Nano patterns** - information about them can be found Nano patterns can be found [Here](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Nano-patterns)
+- **Disable / Enable Nano patterns** - information about them can be found Nano patterns can be found [Here](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Nano-Patterns)
 - **Spartanize current file**
 - **Playground** - An environment you can test the spartanization rules without affecting your project files!
 upon clicking this option, a window similar to this will open:
@@ -66,7 +66,7 @@ Notice, that currently this is the only tipper available for edditing, developer
 
 
 - **Spartanize entire project**
-- **Add SpartanizerUtils file** - by adding this file to your project, you can use our Nano-patterns tippers (information about them can be found [Here](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Nano-patterns))
+- **Add SpartanizerUtils file** - by adding this file to your project, you can use our Nano-patterns tippers (information about them can be found [Here](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Nano-Patterns))
 - **Add New Tipper** - Add your own tippers to the plugin using Leonidas language. (information about the language can be found [Here](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Leonidas))
 
 ![image](http://i.imgur.com/tHdHQY9.png)
