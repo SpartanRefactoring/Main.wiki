@@ -1,5 +1,6 @@
 The Athenizer is a project within the Spartan Refactoring project, which adds the feature of bloating your code in order to make it bigger and easier to debug. The Athenizer offers friendly GUI that allows both bloating and spartanizing your code in an easy way!
-A short video describing the athenizer can be found - [here](bit.ly/athenizer)
+
+A short video describing the athenizer can be found - [here](www.bit.ly/athenizer)
 
 ## Installation
 The Athenizer is part of the Spartan Refactoring plugin, so you need to install the Spartan Refactoring plugin according to the instructions detailed in [Spartan Refactoring Installation Instructions](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-Instructions), and then you'll be able to use all Athenizer features.
