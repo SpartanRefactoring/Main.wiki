@@ -50,45 +50,13 @@ In Import Projects window: uncheck the fluent.ly project (the first one), and re
 
 When the Gradle build is done, you'll see some errors. In order for them to disappear close the il.org.spartan.intellij-spartanizer and il.org.spartan.intellij-spartanizer.test projects.
 
-
-
-
-
-
-
-
-
-By assuming that the current directory is at relative path "?", Clone the repository by:
-
-```
-git clone https://github.com/SpartanRefactoring/Spartanizer.git
-```
-After cloning the repository, you have to build the gradle project:
-1. You may be required to download the updated version of the Eclipse gradle plugin:
-Help -> Install new software -> add -> Name=Gradle, Location=http://download.eclipse.org/buildship/updates/e46/releases/2.x 
-then you can check under Help -> Installation details that you
-Help -> Installation details -> left click "Buildship: eclipse plugins for Gradle" -> Update
-
-2. In Eclipse, go to “File->Import->Existing Gradle Project” and choose the project's directory.
-
-3. Let Eclipse download and import all the required dependencies (including Eclipse Tycho). This may
-take a few minutes if done for the first time.
-Restart Eclipse if necessary.
-
-4. If some changes were made to files as a result of the gradle build, replace them with the HEAD version.
-
+If some changes were made to files as a result of the gradle build, replace them with the HEAD version
 
 Now, in order to run the plugin:
 
-1. Open Eclipse and go to "*Install New Software...*". From the list of install
-   sites, pick *The Eclipse Project Updates* and make sure you've installed all
-   the items from the categories **Eclipse Platform**, **Eclipse Platform SDK**
-   and **Eclipse Plugin Development Tools**. Failure to install one of these
-   will result in import errors.
+In the package explorer, go to `SpartanizerPlugin`->`plugin`->`Launch-Configurations`, right click `Eclipse Application.launch` and choose `Run As`->`Eclipse Application`.
 
-2. In the package explorer, go to `SpartanizerPlugin`->`plugin`->`Launch-Configurations`, right click `Eclipse Application.launch` and choose `Run As`->`Eclipse Application`.
-
-3. Go to *File -> Export...*. Under the *Plug-in Development category*, choose
+In order to export the plugin to a JAR file: Go to *File -> Export...*. Under the *Plug-in Development category*, choose
    the *Deployable plug-ins and fragments*, and continue until the plug-in has
    been built successfully.
 
