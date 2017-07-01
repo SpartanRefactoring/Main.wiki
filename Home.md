@@ -4,7 +4,7 @@ For the IntelliJ Leonidas Plugin please press [here](https://github.com/SpartanR
 ## Getting Started
 * [What is the Spartanizer?](https://github.com/SpartanRefactoring/Spartanizer#spartanizer-huh)
 * [What is the Athenizer?](https://github.com/SpartanRefactoring/Main/wiki/Athenizer-use-cases-examples)
-* [What is the Leonidas engine?](https://github.com/SpartanRefactoring/Main/wiki/Leonidas-IntelliJ)
+* [What is the Leonidas engine?](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Leonidas-Home)
 ## User Manual
 * [Installation instructions](https://github.com/SpartanRefactoring/Spartanizer/wiki/Installation-instructions)
 * [[Athenizer]]
