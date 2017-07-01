@@ -3,6 +3,8 @@
 * Make sure you have jdk8 installed on your machine and find out it's location
 ## Install Me
 The plugin can be installed in one of two options:
+
+### **!!!Please use option 2 today, the market is not updated yet!!!**
 ### Option 1 - Download and Install from JetBrains Plugins Repository
 
 - Open Intellij IDEA Community Edition
