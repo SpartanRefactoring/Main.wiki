@@ -1,4 +1,4 @@
-## The Leonidas Language Definition 
+# Leonidas Language Definition 
 The Leonidas Language defines a way of representing tippers.
 Each tipper is created by specifying a legal Java 8 compilable Class.
 
@@ -62,3 +62,9 @@ Let us have a look at the different parts of what makes a leonidas tipper, a leo
 * The `constraints` method contains logical constraints the code must meet in order to be spartanized. Logical constraints are constraints that don't depend on the structure of the code. In our example, we require the boolean expression of the `if` statement to be a literal boolean (that is, `false` or `true`).
 * The `replacingRules` method specifies how the replacer should work in certain cases.
 * Lastly, the `getExamples` method returns a mapping from pieces of code to how they should look if they were to be spartanized using this tipper.
+
+## Basic Blocks
+
+As was displayed in the example tipper, we can use generalized blocks to represent arbitary pieces of code. That is, if want to represent any type of statement in the tipper, we can simply write `statmenet(0)`, instead of thinking of all the possible statements. If we want to represent some type of boolean expression, we can use the `booleanExpression(1)` basic block.
+
+To be able to reference the same basic block in the matcher and the replacer, and put constraints on them, each block has an ID attached to it. Basic blocks that are defined by functions (i.e. `statement(0)`, `booleanExpression(1)`, `expression(2)`, etc...) have their ID as the first parameter, basic blocks that are defined as identifiers have their id appended at the end of the name: `identifier3`, `method4`, etc...
