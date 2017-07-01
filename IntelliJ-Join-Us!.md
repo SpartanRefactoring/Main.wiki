@@ -7,27 +7,45 @@ In fact, if you used the page, you should almost always update it.
 To join the project, you should first of all clone the project:
 
 ```sh
-git clone https://github.com/TechnionYP5777/Leonidas-FTW.git
+git clone https://github.com/SpartanRefactoring/Main.git
 ```
 
 Now you should follow the steps described below.
 
-## Preparing Your Environment
+## Downloads
 
 - Download IntellliJ community edition 2017.1
 
-- Download and install the latest JDK (1.8.X) fit for your system form here:
+- Download and install the latest JDK (1.8.X) fit for your system from here:
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
-- open the project, wait for intellij to finish all background loading.
+## Importing The Project and Preparing Your Environment
 
-- Go to file-> project structure, and under Project SDK hit new->intellij platform plugin SDK:
+- After cloning the project, launch intellij and open the project by clicking _**import project**_ and choosing the  project folder.
+
+- Choose **_Import project from external model_** and mark **_Gradle_**:
+
+  ![image](https://cloud.githubusercontent.com/assets/22842727/24839782/7af21f22-1d69-11e7-9c67-efe8f8420121.png)
+
+- In the next window make sure to mark **_Use gradle wrapper task configuration_**:
+
+  ![image](https://user-images.githubusercontent.com/22842727/27765039-b502b478-5eb0-11e7-88e7-c3b17d7246fc.png)
+
+- Go on and press finish (no need to change other settings).
+
+  **Now Gradle will start importing jars needed for the project, it might take a while so don't be alarmed if it's not ready right away.**
+
+- if the next window appears, just press OK:
+
+  ![image](https://user-images.githubusercontent.com/22842727/27765184-eb6a3a74-5eb3-11e7-8227-3340d7fba873.png)
+
+- Go to **_file-> project structure_**, and under Project SDK hit **_new->intellij platform plugin SDK_**:
 
   ![image](https://cloud.githubusercontent.com/assets/22842727/24839142/c1fd373c-1d5d-11e7-86b8-b046fe0997dc.png)
 
 - In the opened window select the installation folder of your intelliJ, hit ok:
 
-  ![image](https://cloud.githubusercontent.com/assets/16507852/20651388/4d95ba64-b4ed-11e6-817a-4b9db7c841d4.png)
+  ![image](https://cloud.githubusercontent.com/assets/16507852/20651388/4d95ba64-b4ed-11e6-817a-4b9db7c841d4.png) 
 
   ![image](https://cloud.githubusercontent.com/assets/22842727/24839159/1783efde-1d5e-11e7-8abf-1a25d10571c4.png)
 
@@ -53,30 +71,19 @@ http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 - still under the project structure window, choose SDKs, select the newly created SDK, hit the sourcepath tab, and click the + to add sources to the project:
 
-  ![image](https://cloud.githubusercontent.com/assets/22842727/24839449/019235be-1d63-11e7-9102-6084ab02defc.png)
+  ![image](https://user-images.githubusercontent.com/22842727/27765330-151bd438-5eb7-11e7-9f5c-017774e028b7.png)
 
-- Select the folder where you cloned the intelliJ community source code, and choose all of the files:
+- Select the folder where you cloned the intelliJ community source code, and in the next window choose all the files:
  
  ![image](https://cloud.githubusercontent.com/assets/22842727/24839459/4b59b7d0-1d63-11e7-9084-b821a4082f2e.png)
 
-- Hit ok and apply.
+- Hit apply and OK.
 
-- Again, in the project structure window, choose modules, for all the modules that start with `Leonidas-FTW` do the next steps: choose the module, go to the dependencies tab, and make sure the default module sdk is the one we have created:
+- Again, in the project structure window, choose modules, for all the modules under `il.org.spartan.intellij-spartanizer` do the next steps: choose the module, go to the dependencies tab, and make sure the default module sdk is the one we have just created:
 
-  ![image](https://cloud.githubusercontent.com/assets/22842727/24839701/2e4a0f3c-1d68-11e7-9b3c-a30da4f5118f.png)
+  ![image](https://user-images.githubusercontent.com/22842727/27765435-59319476-5eb9-11e7-97b9-bbc898450d53.png)
 
 All done! You should be able to run the project! When running an intellij plugin project, the result is the spawning of another intellij, containing the plugin!
-
-## Importing
-- After cloning the project, launch intellij and open the project by clicking _**import project**_ and choosing the  project folder.
-
-- Choose **_Import project from external model_** and mark **_Gradle_**:
-
-  ![image](https://cloud.githubusercontent.com/assets/22842727/24839782/7af21f22-1d69-11e7-9c67-efe8f8420121.png)
-
-- Go on and press finish (no need to change other settings).
-
-Now the Gradle will start importing jars needed for the project, it might take a while so don't be alarmed if it's not ready right away.
 
 ## Compiling and Running
 
@@ -84,13 +91,13 @@ Now the Gradle will start importing jars needed for the project, it might take a
 
   ![image](https://cloud.githubusercontent.com/assets/22842727/24839801/eab08af6-1d69-11e7-937a-8535ad464bf4.png)
 
-- Now you will see the Gradle projects menu, to compile the plugin find _**Tasks | intellij | buildPlugin**_ and double click it:
+- Now you will see the Gradle projects menu, to compile the plugin find _**il.org.spartan.intellij-spartanizer | Tasks | intellij | buildPlugin**_ and double click it:
 
-  ![image](https://cloud.githubusercontent.com/assets/22842727/24839839/6e5b1948-1d6a-11e7-8247-68c40633ed81.png)
+![image](https://user-images.githubusercontent.com/22842727/27765456-d7e5a1d6-5eb9-11e7-8246-5f876bdd36c4.png)
 
-- When the compilation process is finished double click _**Tasks | intellij | runIdea**_ to run the plugin:
+- When the compilation process is finished double click _**il.org.spartan.intellij-spartanizer | Tasks | intellij | runIde**_ to run the plugin:
 
-  ![image](https://cloud.githubusercontent.com/assets/22842727/24839847/930ef1a6-1d6a-11e7-89cd-053506688499.png)
+![image](https://user-images.githubusercontent.com/22842727/27765462-06e9217e-5eba-11e7-923d-6df356600d71.png)
 
 A new instance of intellij will be launched, and this instance will be running the plugin!
 You will be getting tips while writing your code in this window.
