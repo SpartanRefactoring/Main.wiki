@@ -16,7 +16,9 @@ This is the recomended way to download the plugin.
 * Note that installing the plugin might slow down your IDE
 ## Compiling from source
 #### Using Git and Gradle
-Before we clone and import the project, we'd like to set the environment for plugin development:
+This installation method is for new developers.
+
+Before we clone and import the project, we'd like to set the required environment for plugin development:
 * It is assumed you have git installed on your machine
 * In Eclipse, go to `Help`->`Install new software` and under `Work with:` choose `The Eclipse Project Updates`
 
@@ -50,19 +52,25 @@ When selecting a wizard choose: Import existing Eclipse projects
 
 In Import Projects window: uncheck the fluent.ly project (the first one), and remain the rest of the projects checked- you should have 9 checked projects. Then press Finish and the Gradle build will start- this stage might take around 20-30 minutes.
 
+If the build have failed, you may try to right click in the project in the Project Explorer and choose `Gradle`->`Refresh Gradle Project` and also in the main menu `Project`->`Clean...` and choose to clean all projects.
+
 When the Gradle build is done, you'll see some errors. In order for them to disappear close the il.org.spartan.intellij-spartanizer and il.org.spartan.intellij-spartanizer.test projects.
 
 If some changes were made to files as a result of the gradle build, replace them with the HEAD version
 
-Now, in order to run the plugin:
+Now, in order to **run the plugin**:
 
 In the package explorer, go to `SpartanizerPlugin`->`plugin`->`Launch-Configurations`, right click `Eclipse Application.launch` and choose `Run As`->`Eclipse Application`.
 
-In order to export the plugin to a JAR file: Go to *File -> Export...*. Under the *Plug-in Development category*, choose
+A new eclipse window will be opened and this is where you can debug the current version of the plugin.
+
+
+
+In order to **export the plugin to a JAR file**: Go to *File -> Export...*. Under the *Plug-in Development category*, choose
    the *Deployable plug-ins and fragments*, and continue until the plug-in has
    been built successfully.
 
-If the run have failed, you may try to right click in the project in the Project Explorer and choose `Gradle`->`Refresh Gradle Project` and also in the main menu `Project`->`Clean...` and choose to clean all projects.
+
 
 
 # In Order to Use the Joystick
