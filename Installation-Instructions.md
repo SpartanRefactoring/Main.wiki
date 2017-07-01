@@ -14,7 +14,7 @@ This is the recomended way to download the plugin.
 4. Start Eclipse.
 * In order to find the dropins folder in macOS- right click on Eclipse logo (in Finder, Applications folder) and choose `show package contents`. Then go to `Contents`->`Eclipse`->`dropins`
 * Note that installing the plugin might slow down your IDE
-## Compiling from source (e.g, as a developer)
+## Compiling from source (i.e, as a developer)
 #### Using Git and Gradle
 This installation method is for new developers in our project.
 
