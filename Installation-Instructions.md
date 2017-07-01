@@ -26,7 +26,6 @@ Before we clone and import the project, we'd like to set the environment for plu
   - Eclipse Java Development Tools
   - Eclipse Plugin Development Tools
   This part might take a few minutes
----reminder to add how to check current version.
 
 * You are required to have the updated version of the Eclipse gradle plugin. To download go to: `Help` -> `Install new software` -> `add` -> Name=Gradle, Location=http://download.eclipse.org/buildship/updates/e46/releases/2.x then choose "Buildship: eclipse plugins for Gradle" and Finish.
 
@@ -47,7 +46,9 @@ In the Branch Selection window choose the HEAD (currently the HEAD is mazter)
 
 When selecting a wizard choose: Import existing Eclipse projects
 
-In Import Projects window: uncheck the fluent.ly project (the first one), and remain the rest of the projects checked- you should have 9 checked projects. Then press Finish and the Gradle build will start- this stage might take ...
+In Import Projects window: uncheck the fluent.ly project (the first one), and remain the rest of the projects checked- you should have 9 checked projects. Then press Finish and the Gradle build will start- this stage might take around 20-30 minutes.
+
+When the Gradle build is done, you'll see some errors. In order for them to disappear close the il.org.spartan.intellij-spartanizer and il.org.spartan.intellij-spartanizer.test projects.
 
 
 
