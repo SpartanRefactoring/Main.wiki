@@ -1,0 +1,20 @@
+Welcome to the IntelliJ - Leonidas wiki!
+Here you will find plugin tutorials, theoretical discussions and developers notes.
+## User Manual
+* [Installation instructions](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Install-Me)
+* [User Guide](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/User-Guide)
+
+## Developer Guide
+#### How to start?
+* [Joining develop team!](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Join-US!)
+* [Our coding standards](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Coding-Standards)
+* [Opening new issue rules](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Opening-New-Issue)
+* Study the Leonidas language and Engine - Coming soon...
+
+## Information
+* [What is Leonidas language?](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Leonidas)
+* [What are Nano - Patterns?](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Nano-patterns)
+
+
+#### Methodology
+* [Work with IntelliJ & GIT!](https://webcourse.cs.technion.ac.il/236703/Spring2017/ho/WCFiles/ide_git_workshop.pdf)
