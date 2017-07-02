@@ -10,7 +10,7 @@ If you have already installed the plugin from a jar file in the past, go to ecli
 [comment]: <>(- For more info, see the plugin's [page](https://www.google.co.il/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwj7p7iPwL7PAhUrI8AKHW87AVsQFggaMAA&url=https%3A%2F%2Fmarketplace.eclipse.org%2Fcontent%2Fspartan-refactoring-0&usg=AFQjCNFaOBCLW8-CKYYnfLFCjakdWM1qjA&sig2=Z1zbbkq96-iECkhmMf5Qcw&bvm=bv.134495766,d.ZGg\) on eclipse marketplace\))
 ## Installing from a jar:
 This is the recomended way to download the plugin.
-1. Download the jar file from the latest [Release](https://github.com/SpartanRefactoring/Main/releases). Make sure not to download a release of the SpartanizeJ.
+1. Download the jar file from the latest [Release](https://github.com/SpartanRefactoring/Main/releases). Make sure  to download a release called either Version, spartanazier or athenizer, and not a different release (such as SpartanizerJ or the desktop application).
 2. If your Eclipse is open, close it.
 3. Put the jar file in eclipse/dropins folder.
 4. Start Eclipse.
