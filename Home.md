@@ -1,6 +1,8 @@
 Welcome to the Spartanizer wiki! Here you will find plugin tutorials, theoretical discussions and developers notes.
-### Athenizer Plugin
-For any summed up details for the "client-game" regarding the Athenizer Plugin please press [here](https://github.com/SpartanRefactoring/Main/wiki/Athenizer-Plugin-TL;DR)
+## Athenizer Plugin
+
+For any summed up **details for the "client-game"** regarding the Athenizer Plugin please press [here](https://github.com/SpartanRefactoring/Main/wiki/Athenizer-Plugin-TL;DR)
+
 ### IntelliJ Leonidas
 For the IntelliJ Leonidas Plugin please press [here](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Leonidas-Home)
 ## Getting Started
