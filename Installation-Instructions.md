@@ -16,7 +16,7 @@ This is the recomended way to download the plugin.
 4. Start Eclipse.
 
 Your toolbar should have the following 4 buttons marked in red:
-![new buttons](https://www.dropbox.com/s/ju5l8m1icvarba8/SCREENSHOT_ATHEN.png?dl=0)
+![new buttons](https://www.dropbox.com/s/ju5l8m1icvarba8/SCREENSHOT_ATHEN.png)
 
 * In order to find the dropins folder in macOS- right click on Eclipse logo (in Finder, Applications folder) and choose `show package contents`. Then go to `Contents`->`Eclipse`->`dropins`
 * Note that installing the plugin might slow down your IDE
