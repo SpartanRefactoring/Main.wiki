@@ -13,7 +13,7 @@ On a more specific level, this page may also be helpful to whoever is part of th
 
 ## Information
 * [A short video describing the Athenizer](https://bit.ly/athenizer)
-* [Athenizer Use-Case Examples](https://github.com/SpartanRefactoring/Main/wiki/Athenizer-use-cases-examples)
+* [Athenizer Use-Case Examples](https://github.com/SpartanRefactoring/Main/wiki/Experience-the-Athenizer-and-Spartanizer)
 
 #### Methodology
 * [QA Policy](https://github.com/SpartanRefactoring/Main/wiki/Quality-Assurance-and-Project-Standard)
