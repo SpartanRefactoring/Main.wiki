@@ -23,7 +23,7 @@ The plugin can be installed in one of two options:
 ### Option 2 - Download from GitHub and Install
 - Go to: https://github.com/SpartanRefactoring/Main/releases
   ![image](https://cloud.githubusercontent.com/assets/15859817/26761852/b83440fc-493f-11e7-954c-d54c4e71aea1.png)
-- look for the `SpartanizeJ L1.0` release.
+- look for the SpartanizeJ release.
 - Click On the "IntelliJSpartanizer.zip"
 - Save the file on your disk, remember the location
 - Open Intellij IDEA
