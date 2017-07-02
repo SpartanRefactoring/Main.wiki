@@ -43,7 +43,7 @@ If not, choose `Update...` or look for them again in the New software section in
 
 Now we can finally import the project to Eclipse!
 
-###importing directly from eclipse
+### importing directly from eclipse
 
 The import process assumes you don't have the project resources in Eclipse or on the file system. If you do, please delete them before starting the process.
 
@@ -59,13 +59,13 @@ In Import Projects window: uncheck the fluent.ly project (the first one), and ke
 
 If the build has failed, you may try to right click in the project in the Project Explorer and choose `Gradle`->`Refresh Gradle Project` and also in the main menu `Project`->`Clean...` and choose to clean all projects.
 
-###importing from source code/an existing clone
+### importing from source code/an existing clone
 
 First, clone the project from [this repository](https://github.com/SpartanRefactoring/Main) or download the desired sources from our [releases page](https://github.com/SpartanRefactoring/Main/releases). 
 
 Once you have the desired code downloaded, open eclipse and choose `file`->`import`. In the new window pick `Gradle`->`Existing Gradle Project` and click next. If gradle doesn't show up in the list, go back and make sure gradle is properly installed. In the next window, click browse and choose the Main directory of the code. Make sure to choose the upper most directory created by the clone/present in the source code called Main. Click on finish and wait until the project is imported. This proccess may take a few minutes as a lot of dependencies have to be downloaded by the project.
 
-###After the project is imported
+### After the project is imported
 
 When the Gradle build is done, you'll see some errors. In order for them to disappear close the il.org.spartan.intellij-spartanizer and il.org.spartan.intellij-spartanizer.test projects.
 Keep in mind that some warnings might still show up, but those warnings, as you will see, are not from our project (spartanizer-plugin) therefore, you can ignore them. 
