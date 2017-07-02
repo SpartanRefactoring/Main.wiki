@@ -14,6 +14,10 @@ This is the recomended way to download the plugin.
 2. If your Eclipse is open, close it.
 3. Put the jar file in eclipse/dropins folder.
 4. Start Eclipse.
+
+Your toolbar should have the following 4 buttons marked in red:
+![new buttons](https://www.dropbox.com/s/ju5l8m1icvarba8/SCREENSHOT_ATHEN.png?dl=0)
+
 * In order to find the dropins folder in macOS- right click on Eclipse logo (in Finder, Applications folder) and choose `show package contents`. Then go to `Contents`->`Eclipse`->`dropins`
 * Note that installing the plugin might slow down your IDE
 * After the installation, the spartanizer menu should be added next to the refactor menu, and a few new buttons will appear on the toolbar.
