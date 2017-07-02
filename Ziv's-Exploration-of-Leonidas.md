@@ -1,5 +1,9 @@
 Soooo....
 
-I started by downloading intellij (which took an hour with techpublic :D )
+I started by downloading intellij (which took over an hour with techpublic :D )
 
 The plugin installation was clear (Maybe you should add text for all the stages instead of just circling a button)
+
+Next I opened the playground to play with it a bit.
+I found a bug where the tabs are'nt transferring correctly (adding an issue)
+![tab problem](http://i.imgur.com/ZrfgP7r.png)
