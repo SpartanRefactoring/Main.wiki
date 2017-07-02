@@ -79,4 +79,4 @@ To widget can be activated from:
 * `Spartanizer->Widget->Launch Spartan Widget`
 * pressing `ctrl+alt+w`
 
-The widget prefernces page can be accessed from the eclipse preferences page (found under `window->preferences`), under `java->spartanization tips->widget`. In that page you can configure what each button does and add/remove buttons from the widget. In the future, more operations will be added to choose from and the widget will allow more customization. 
+The widget prefernces page can be accessed from the eclipse preferences page (found under `window->preferences`), under `java->spartanization tips->widget`. In that page you can add buttons to the widget. In the future, more operations will be added to choose from and the widget will allow more customization. 
