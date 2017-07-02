@@ -1,5 +1,7 @@
 # Install Me:
-Before installing, check whether you have an older version of the plugin installed on your Eclipse: go to the main menu and choose `Help`->`Installation Details`, search for the Spartan Refactoring plugin, if it appears there, uninstall it. Then restart Eclipse.
+Before installing, check whether you have an older version of the plugin installed on your Eclipse (Eclipse Marketplace installation): go to the main menu and choose `Help`->`Installation Details`, search for the Spartan Refactoring plugin, if it appears there, uninstall it. Then restart Eclipse.
+
+If you have already installed the plugin from a jar file in the past, go to eclipse/dropins folder, delete the spartanizer jar file, and restart Eclipse.
 
 [comment]: <>(##Installing from the Eclipse MarketPlace)
 [comment]: <>(This is the recommended way to install the plugin.)
@@ -41,6 +43,8 @@ If not, choose `Update...` or look for them again in the New software section in
 
 
 Now we can finally import the project to Eclipse!
+
+The import process assumes you don't have the project resources in Eclipse or on the file system. If you do, please delete them before starting the process.
 
 Go to `File`->`Import...` and choose `Git`->`Projects from Git` then choose `clone URI`.
 
