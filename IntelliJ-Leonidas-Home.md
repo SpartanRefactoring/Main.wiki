@@ -6,7 +6,7 @@ Here you will find plugin tutorials, theoretical discussions and developers note
 
 ## Developer Guide
 #### How to start?
-* [Joining develop team!](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Join-Us!)
+* [Joining the developer team!](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Join-Us!)
 * [Our coding standards](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Coding-Standards)
 * [Opening new issue rules](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-Opening-New-Issue)
 * [Writing new tipper](https://github.com/SpartanRefactoring/Main/wiki/IntelliJ-How-to-Write-Leonidas-Tippers)
