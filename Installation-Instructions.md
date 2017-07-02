@@ -16,6 +16,7 @@ This is the recomended way to download the plugin.
 4. Start Eclipse.
 * In order to find the dropins folder in macOS- right click on Eclipse logo (in Finder, Applications folder) and choose `show package contents`. Then go to `Contents`->`Eclipse`->`dropins`
 * Note that installing the plugin might slow down your IDE
+* After the installation, the spartanizer menu should be added next to the refactor menu, and a few new buttons will appear on the toolbar.
 ## Compiling from source (i.e, as a developer)
 #### Preconditions to installation
 This installation method is for new developers in our project.
