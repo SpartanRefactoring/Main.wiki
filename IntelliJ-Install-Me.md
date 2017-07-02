@@ -1,5 +1,5 @@
 ## Requierments:
-* The plugin can be installed on any IntelliJ Community version not early than **IntelliJ 2014.1**
+* The plugin can be installed on any IntelliJ Community version not earlier than **IntelliJ 2014.1**
 * Make sure you have jdk8 installed on your machine and find out it's location
 ## Install Me
 The plugin can be installed in one of two options:
