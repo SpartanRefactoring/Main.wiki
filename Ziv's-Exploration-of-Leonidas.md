@@ -20,3 +20,6 @@ The UI is very confusing, Hard to look at the examples when you need to keep the
 Furthermore, How should I know that double click on a line opens an "edit tipper" window? :'(
 Found out that some of the rules doesn't have an example. Opened an issue about that.
 
+Went to the "Add New Tipper" window, which had no window title, and was bigger than my screen
+(Opened an issue about that)
+
