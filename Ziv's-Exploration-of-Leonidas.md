@@ -12,3 +12,5 @@ Appearently, Since I installed the plugin according to the outdated repo, the bu
 (Maybe you should update the old repo that it's irrelevant)
 
 Next, I'm going to install the plugin the right way :D 
+Installed, Still removing all the tabs, reopenning the issue
+![](blob:http://imgur.com/be3ff3d8-1ba2-4f1c-bbf3-cb0d7f47add4)
