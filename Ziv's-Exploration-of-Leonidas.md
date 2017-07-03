@@ -14,3 +14,9 @@ Appearently, Since I installed the plugin according to the outdated repo, the bu
 Next, I'm going to install the plugin the right way :D 
 Installed, Still removing all the tabs, reopenning the issue
 ![tab problem all over again](http://i.imgur.com/L2edwyp.png)
+
+Next, I looked into which spartanizing options there are,
+The UI is very confusing, Hard to look at the examples when you need to keep the mouse at the same spot.
+Furthermore, How should I know that double click on a line opens an "edit tipper" window? :'(
+Found out that some of the rules doesn't have an example. Opened an issue about that.
+
