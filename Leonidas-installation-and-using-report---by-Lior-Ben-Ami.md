@@ -22,5 +22,5 @@ I especially liked the playground option, where you can practice, and ‘underst
 ![playground](http://imgur.com/a/s8mIR)
 Also the toolbox controller was a nice addition. Simple and informative way to control the app:
 
-![control](https://ibb.co/nfbN5F)
+![control](http://imgur.com/a/cKQA0)
 
