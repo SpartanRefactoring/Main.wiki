@@ -13,4 +13,4 @@ Appearently, Since I installed the plugin according to the outdated repo, the bu
 
 Next, I'm going to install the plugin the right way :D 
 Installed, Still removing all the tabs, reopenning the issue
-![tab problem all over again](blob:http://imgur.com/be3ff3d8-1ba2-4f1c-bbf3-cb0d7f47add4)
+![tab problem all over again](http://i.imgur.com/L2edwyp.png)
