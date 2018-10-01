@@ -1,9 +1,9 @@
 From issue #1385 (better as wiki)
+
 Since I probably can't push this template to git, here is the template I've defined to create new leonidas tippers. Right click any file in the explorer -> new -> edit file templates -> files -> big green plus
 Give your template a name and paste this code:
 
-`
-package il.org.spartan.Leonidas.plugin.tippers.leonidas;
+`package il.org.spartan.Leonidas.plugin.tippers.leonidas;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -64,3 +64,4 @@ public class ${NAME} implements LeonidasTipperDefinition {
     }
 }
 `
+
